@@ -1,8 +1,8 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-11-28T21:00:02.075Z",
- "count": 6,
+ "fetchedAt": "2026-11-28T21:10:02.077Z",
+ "count": 5,
  "items": [
   {
    "seq": 1,
@@ -19,8 +19,8 @@
    "category": "火災",
    "place": "新竹市香山區牛埔南路",
    "unit": "香山分隊",
-   "status": "已到達",
-   "state": "unknown"
+   "status": "已返隊",
+   "state": "closed"
   },
   {
    "seq": 3,
@@ -33,15 +33,6 @@
   },
   {
    "seq": 4,
-   "receivedAt": "2026-11-28T18:30:34.000Z",
-   "category": "緊急救護",
-   "place": "新竹市東區中華路二段",
-   "unit": "三民分隊",
-   "status": "已返隊",
-   "state": "closed"
-  },
-  {
-   "seq": 5,
    "receivedAt": "2026-11-28T16:15:02.000Z",
    "category": "緊急救護",
    "place": "新竹市東區明湖路",
@@ -50,7 +41,7 @@
    "state": "closed"
   },
   {
-   "seq": 6,
+   "seq": 5,
    "receivedAt": "2026-11-28T11:19:52.000Z",
    "category": "火災",
    "place": "新竹市香山區牛埔南路",
