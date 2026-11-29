@@ -1,20 +1,38 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-11-29T08:20:01.427Z",
- "count": 6,
+ "fetchedAt": "2026-11-29T08:30:01.420Z",
+ "count": 8,
  "items": [
   {
    "seq": 1,
-   "receivedAt": "2026-11-29T08:05:05.000Z",
+   "receivedAt": "2026-11-29T08:23:44.000Z",
    "category": "緊急救護",
-   "place": "新竹市香山區瑞光街",
-   "unit": "香山分隊",
+   "place": "新竹市香山區中華路六段",
+   "unit": "明湖分隊",
+   "status": "已出動",
+   "state": "dispatched"
+  },
+  {
+   "seq": 2,
+   "receivedAt": "2026-11-29T08:22:39.000Z",
+   "category": "緊急救護",
+   "place": "新竹市東區光復路一段",
+   "unit": "金山分隊",
    "status": "已到達",
    "state": "unknown"
   },
   {
-   "seq": 2,
+   "seq": 3,
+   "receivedAt": "2026-11-29T08:05:05.000Z",
+   "category": "緊急救護",
+   "place": "新竹市香山區瑞光街",
+   "unit": "香山分隊",
+   "status": "送醫中",
+   "state": "unknown"
+  },
+  {
+   "seq": 4,
    "receivedAt": "2026-11-29T07:50:01.000Z",
    "category": "緊急救護",
    "place": "新竹市東區水利路",
@@ -23,7 +41,7 @@
    "state": "unknown"
   },
   {
-   "seq": 3,
+   "seq": 5,
    "receivedAt": "2026-11-29T07:48:20.000Z",
    "category": "緊急救護",
    "place": "新竹市香山區南湖路",
@@ -32,7 +50,7 @@
    "state": "unknown"
   },
   {
-   "seq": 4,
+   "seq": 6,
    "receivedAt": "2026-11-29T04:27:00.000Z",
    "category": "其他",
    "place": "新竹市北區成功路",
@@ -41,7 +59,7 @@
    "state": "returning"
   },
   {
-   "seq": 5,
+   "seq": 7,
    "receivedAt": "2026-11-29T01:36:43.000Z",
    "category": "其他",
    "place": "新竹市十八尖山寶山路",
@@ -50,7 +68,7 @@
    "state": "returning"
   },
   {
-   "seq": 6,
+   "seq": 8,
    "receivedAt": "2026-11-29T00:26:28.000Z",
    "category": "其他",
    "place": "新竹市茄冬景觀大道靠近雙林路",
