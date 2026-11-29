@@ -1,18 +1,9 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-11-29T09:30:01.535Z",
- "count": 9,
+ "fetchedAt": "2026-11-29T09:40:01.534Z",
+ "count": 8,
  "items": [
-  {
-   "seq": 2,
-   "receivedAt": "2026-11-29T09:10:12.000Z",
-   "category": "緊急救護",
-   "place": "新竹市東區中正路",
-   "unit": "三民分隊",
-   "status": "已到達",
-   "state": "unknown"
-  },
   {
    "seq": 1,
    "receivedAt": "2026-11-29T09:10:06.000Z",
@@ -23,43 +14,43 @@
    "state": "unknown"
   },
   {
-   "seq": 3,
+   "seq": 2,
    "receivedAt": "2026-11-29T09:09:01.000Z",
    "category": "緊急救護",
    "place": "新竹市北區境福街",
    "unit": "竹光分隊",
-   "status": "已到達",
-   "state": "unknown"
-  },
-  {
-   "seq": 4,
-   "receivedAt": "2026-11-29T09:06:30.000Z",
-   "category": "緊急救護",
-   "place": "新竹市東區仁愛街",
-   "unit": "中山分隊",
-   "status": "已到達",
-   "state": "unknown"
-  },
-  {
-   "seq": 5,
-   "receivedAt": "2026-11-29T08:57:02.000Z",
-   "category": "緊急救護",
-   "place": "新竹市東區食品路",
-   "unit": "光復分隊",
-   "status": "已到達",
-   "state": "unknown"
-  },
-  {
-   "seq": 6,
-   "receivedAt": "2026-11-29T08:23:44.000Z",
-   "category": "緊急救護",
-   "place": "新竹市香山區中華路六段",
-   "unit": "明湖分隊",
    "status": "已到院",
    "state": "unknown"
   },
   {
-   "seq": 7,
+   "seq": 3,
+   "receivedAt": "2026-11-29T09:06:30.000Z",
+   "category": "緊急救護",
+   "place": "新竹市東區仁愛街",
+   "unit": "中山分隊",
+   "status": "已到院",
+   "state": "unknown"
+  },
+  {
+   "seq": 4,
+   "receivedAt": "2026-11-29T08:57:02.000Z",
+   "category": "緊急救護",
+   "place": "新竹市東區食品路",
+   "unit": "光復分隊",
+   "status": "已到院",
+   "state": "unknown"
+  },
+  {
+   "seq": 5,
+   "receivedAt": "2026-11-29T08:23:44.000Z",
+   "category": "緊急救護",
+   "place": "新竹市香山區中華路六段",
+   "unit": "明湖分隊",
+   "status": "已返隊",
+   "state": "closed"
+  },
+  {
+   "seq": 6,
    "receivedAt": "2026-11-29T04:27:00.000Z",
    "category": "其他",
    "place": "新竹市北區成功路",
@@ -68,7 +59,7 @@
    "state": "returning"
   },
   {
-   "seq": 8,
+   "seq": 7,
    "receivedAt": "2026-11-29T01:36:43.000Z",
    "category": "其他",
    "place": "新竹市十八尖山寶山路",
@@ -77,7 +68,7 @@
    "state": "returning"
   },
   {
-   "seq": 9,
+   "seq": 8,
    "receivedAt": "2026-11-29T00:26:28.000Z",
    "category": "其他",
    "place": "新竹市茄冬景觀大道靠近雙林路",
