@@ -1,8 +1,8 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-11-29T03:10:02.711Z",
- "count": 4,
+ "fetchedAt": "2026-11-29T03:20:02.259Z",
+ "count": 3,
  "items": [
   {
    "seq": 1,
@@ -10,20 +10,11 @@
    "category": "緊急救護",
    "place": "新竹市香山區延平路二段",
    "unit": "南寮分隊",
-   "status": "送醫中",
-   "state": "unknown"
-  },
-  {
-   "seq": 2,
-   "receivedAt": "2026-11-29T02:12:11.000Z",
-   "category": "緊急救護",
-   "place": "新竹市香山區凌雲街",
-   "unit": "竹光分隊",
    "status": "返隊中",
    "state": "returning"
   },
   {
-   "seq": 3,
+   "seq": 2,
    "receivedAt": "2026-11-29T01:36:43.000Z",
    "category": "其他",
    "place": "新竹市十八尖山寶山路",
@@ -32,7 +23,7 @@
    "state": "dispatched"
   },
   {
-   "seq": 4,
+   "seq": 3,
    "receivedAt": "2026-11-29T00:26:28.000Z",
    "category": "其他",
    "place": "新竹市茄冬景觀大道靠近雙林路",
