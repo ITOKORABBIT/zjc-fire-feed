@@ -1,20 +1,11 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-11-30T11:50:01.761Z",
- "count": 5,
+ "fetchedAt": "2026-11-30T12:00:02.105Z",
+ "count": 4,
  "items": [
   {
    "seq": 1,
-   "receivedAt": "2026-11-30T11:03:39.000Z",
-   "category": "其他",
-   "place": "新竹市東區南大路",
-   "unit": "光復分隊",
-   "status": "已返隊",
-   "state": "closed"
-  },
-  {
-   "seq": 2,
    "receivedAt": "2026-11-30T10:53:29.000Z",
    "category": "緊急救護",
    "place": "新竹市北區光華街",
@@ -23,7 +14,7 @@
    "state": "closed"
   },
   {
-   "seq": 3,
+   "seq": 2,
    "receivedAt": "2026-11-30T08:06:14.000Z",
    "category": "其他",
    "place": "新竹市東區明湖路",
@@ -32,7 +23,7 @@
    "state": "returning"
   },
   {
-   "seq": 4,
+   "seq": 3,
    "receivedAt": "2026-11-30T06:13:45.000Z",
    "category": "其他",
    "place": "新竹市東區高翠路",
@@ -41,7 +32,7 @@
    "state": "returning"
   },
   {
-   "seq": 5,
+   "seq": 4,
    "receivedAt": "2026-11-30T05:36:55.000Z",
    "category": "其他",
    "place": "新竹市北區金雅路",
