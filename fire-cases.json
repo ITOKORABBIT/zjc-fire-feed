@@ -1,29 +1,20 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-01T05:00:01.574Z",
- "count": 8,
+ "fetchedAt": "2026-12-01T05:10:01.578Z",
+ "count": 3,
  "items": [
   {
    "seq": 1,
-   "receivedAt": "2026-12-01T04:57:07.000Z",
-   "category": "緊急救護",
-   "place": "新竹市北區東大路二段",
-   "unit": "竹光分隊",
-   "status": "已出動",
-   "state": "dispatched"
-  },
-  {
-   "seq": 2,
    "receivedAt": "2026-12-01T04:52:35.000Z",
    "category": "緊急救護",
    "place": "新竹市",
    "unit": "明湖分隊",
-   "status": "已出動",
-   "state": "dispatched"
+   "status": "送醫中",
+   "state": "unknown"
   },
   {
-   "seq": 3,
+   "seq": 2,
    "receivedAt": "2026-12-01T04:25:31.000Z",
    "category": "緊急救護",
    "place": "新竹市東區溪埔路",
@@ -32,49 +23,13 @@
    "state": "closed"
   },
   {
-   "seq": 4,
+   "seq": 3,
    "receivedAt": "2026-12-01T03:46:19.000Z",
    "category": "緊急救護",
    "place": "新竹市東區公道五路二段",
    "unit": "埔頂分隊",
    "status": "已返隊",
    "state": "closed"
-  },
-  {
-   "seq": 5,
-   "receivedAt": "2026-12-01T03:44:46.000Z",
-   "category": "其他",
-   "place": "新竹市北區竹光分隊[西大路",
-   "unit": "委外廠商",
-   "status": "返隊中",
-   "state": "returning"
-  },
-  {
-   "seq": 6,
-   "receivedAt": "2026-12-01T03:41:46.000Z",
-   "category": "緊急救護",
-   "place": "新竹市北區水田街",
-   "unit": "三民分隊",
-   "status": "已返隊",
-   "state": "closed"
-  },
-  {
-   "seq": 7,
-   "receivedAt": "2026-12-01T03:34:56.000Z",
-   "category": "其他",
-   "place": "新竹市東區明湖路",
-   "unit": "委外廠商",
-   "status": "返隊中",
-   "state": "returning"
-  },
-  {
-   "seq": 8,
-   "receivedAt": "2026-12-01T02:45:08.000Z",
-   "category": "其他",
-   "place": "新竹市",
-   "unit": "委外廠商",
-   "status": "返隊中",
-   "state": "returning"
   }
  ]
 }
