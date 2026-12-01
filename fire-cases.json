@@ -1,38 +1,29 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-01T14:10:02.074Z",
- "count": 4,
+ "fetchedAt": "2026-12-01T14:20:02.062Z",
+ "count": 3,
  "items": [
   {
+   "seq": 1,
+   "receivedAt": "2026-12-01T14:16:13.000Z",
+   "category": "其他",
+   "place": "新竹市北區光復路二段",
+   "unit": "委外廠商",
+   "status": "已派遣",
+   "state": "dispatched"
+  },
+  {
    "seq": 2,
-   "receivedAt": "2026-12-01T13:33:28.000Z",
+   "receivedAt": "2026-12-01T14:10:37.000Z",
    "category": "緊急救護",
-   "place": "新竹市東區光復路二段",
-   "unit": "埔頂分隊",
-   "status": "已到院",
+   "place": "新竹市東區東門街",
+   "unit": "中山分隊",
+   "status": "已到達",
    "state": "unknown"
   },
   {
-   "seq": 1,
-   "receivedAt": "2026-12-01T13:33:08.000Z",
-   "category": "緊急救護",
-   "place": "新竹市北區三級古蹟_新竹都城隍廟[中山路",
-   "unit": "中山分隊",
-   "status": "已返隊",
-   "state": "closed"
-  },
-  {
    "seq": 3,
-   "receivedAt": "2026-12-01T12:58:49.000Z",
-   "category": "緊急救護",
-   "place": "新竹市東區高翠路",
-   "unit": "明湖分隊",
-   "status": "已返隊",
-   "state": "closed"
-  },
-  {
-   "seq": 4,
    "receivedAt": "2026-12-01T08:45:26.000Z",
    "category": "其他",
    "place": "光復路一段",
