@@ -1,8 +1,8 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-02T11:00:02.019Z",
- "count": 8,
+ "fetchedAt": "2026-12-02T11:10:02.031Z",
+ "count": 4,
  "items": [
   {
    "seq": 1,
@@ -10,47 +10,11 @@
    "category": "緊急救護",
    "place": "新竹市東區埔頂路和新莊街",
    "unit": "金山分隊",
-   "status": "送醫中",
+   "status": "已到院",
    "state": "unknown"
   },
   {
    "seq": 2,
-   "receivedAt": "2026-12-02T10:23:25.000Z",
-   "category": "緊急救護",
-   "place": "新竹市北區中和路",
-   "unit": "竹光分隊",
-   "status": "已返隊",
-   "state": "closed"
-  },
-  {
-   "seq": 4,
-   "receivedAt": "2026-12-02T10:15:09.000Z",
-   "category": "緊急救護",
-   "place": "新竹市北區金竹路",
-   "unit": "三民分隊",
-   "status": "已到院",
-   "state": "unknown"
-  },
-  {
-   "seq": 3,
-   "receivedAt": "2026-12-02T10:14:55.000Z",
-   "category": "緊急救護",
-   "place": "新竹市北區中和路",
-   "unit": "香山分隊",
-   "status": "已到院",
-   "state": "unknown"
-  },
-  {
-   "seq": 5,
-   "receivedAt": "2026-12-02T08:59:11.000Z",
-   "category": "緊急救護",
-   "place": "新竹市香山區五福路二段",
-   "unit": "朝山分隊",
-   "status": "已返隊",
-   "state": "closed"
-  },
-  {
-   "seq": 6,
    "receivedAt": "2026-12-02T08:56:21.000Z",
    "category": "其他",
    "place": "新竹市東區公園路和東大路一段",
@@ -59,7 +23,7 @@
    "state": "dispatched"
   },
   {
-   "seq": 7,
+   "seq": 3,
    "receivedAt": "2026-12-02T05:26:29.000Z",
    "category": "其他",
    "place": "新竹市東區埔頂分隊[光復路一段",
@@ -68,7 +32,7 @@
    "state": "dispatched"
   },
   {
-   "seq": 8,
+   "seq": 4,
    "receivedAt": "2026-12-02T05:06:07.000Z",
    "category": "其他",
    "place": "新竹市香山區香檳三街",
