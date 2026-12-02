@@ -1,26 +1,26 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-02T22:00:01.555Z",
+ "fetchedAt": "2026-12-02T22:10:02.573Z",
  "count": 10,
  "items": [
   {
    "seq": 1,
+   "receivedAt": "2026-12-02T22:01:04.000Z",
+   "category": "緊急救護",
+   "place": "新竹市東區公道五路二段",
+   "unit": "埔頂分隊",
+   "status": "已到達",
+   "state": "unknown"
+  },
+  {
+   "seq": 2,
    "receivedAt": "2026-12-02T21:58:58.000Z",
    "category": "緊急救護",
    "place": "新竹市東區力行三路",
    "unit": "金山分隊",
-   "status": "已派遣",
-   "state": "dispatched"
-  },
-  {
-   "seq": 2,
-   "receivedAt": "2026-12-02T21:17:24.000Z",
-   "category": "緊急救護",
-   "place": "新竹市東區民權路",
-   "unit": "三民分隊",
-   "status": "已返隊",
-   "state": "closed"
+   "status": "送醫中",
+   "state": "unknown"
   },
   {
    "seq": 3,
