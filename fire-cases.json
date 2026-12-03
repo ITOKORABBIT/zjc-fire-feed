@@ -1,38 +1,29 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-03T12:30:02.926Z",
- "count": 7,
+ "fetchedAt": "2026-12-03T12:40:02.232Z",
+ "count": 5,
  "items": [
   {
    "seq": 1,
+   "receivedAt": "2026-12-03T12:35:18.000Z",
+   "category": "緊急救護",
+   "place": "新竹市東區埔頂一路",
+   "unit": "埔頂分隊",
+   "status": "已出動",
+   "state": "dispatched"
+  },
+  {
+   "seq": 2,
    "receivedAt": "2026-12-03T12:18:17.000Z",
    "category": "緊急救護",
    "place": "新竹市東區光復路一段",
    "unit": "金山分隊",
-   "status": "已到達",
+   "status": "已到院",
    "state": "unknown"
   },
   {
-   "seq": 2,
-   "receivedAt": "2026-12-03T11:47:00.000Z",
-   "category": "緊急救護",
-   "place": "新竹市北區西大路",
-   "unit": "中山分隊",
-   "status": "已返隊",
-   "state": "closed"
-  },
-  {
    "seq": 3,
-   "receivedAt": "2026-12-03T11:24:45.000Z",
-   "category": "緊急救護",
-   "place": "新竹市香山區中山路",
-   "unit": "香山分隊",
-   "status": "已返隊",
-   "state": "closed"
-  },
-  {
-   "seq": 4,
    "receivedAt": "2026-12-03T09:49:42.000Z",
    "category": "緊急救護",
    "place": "新竹市香山區浸水北街",
@@ -41,7 +32,7 @@
    "state": "closed"
   },
   {
-   "seq": 5,
+   "seq": 4,
    "receivedAt": "2026-12-03T09:37:48.000Z",
    "category": "緊急救護",
    "place": "新竹市東區",
@@ -50,22 +41,13 @@
    "state": "unknown"
   },
   {
-   "seq": 6,
+   "seq": 5,
    "receivedAt": "2026-12-03T06:11:01.000Z",
    "category": "其他",
    "place": "新竹市北區舊港里",
    "unit": "委外廠商",
    "status": "已派遣",
    "state": "dispatched"
-  },
-  {
-   "seq": 7,
-   "receivedAt": "2026-12-02T05:06:07.000Z",
-   "category": "其他",
-   "place": "新竹市香山區香檳三街",
-   "unit": "委外廠商",
-   "status": "返隊中",
-   "state": "returning"
   }
  ]
 }
