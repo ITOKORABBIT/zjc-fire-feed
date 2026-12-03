@@ -1,8 +1,8 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-03T14:40:03.852Z",
- "count": 3,
+ "fetchedAt": "2026-12-03T14:50:02.304Z",
+ "count": 2,
  "items": [
   {
    "seq": 1,
@@ -15,15 +15,6 @@
   },
   {
    "seq": 2,
-   "receivedAt": "2026-12-03T09:37:48.000Z",
-   "category": "緊急救護",
-   "place": "新竹市東區",
-   "unit": "三民分隊,明湖分隊,竹光分隊,第二大隊",
-   "status": "返隊中",
-   "state": "returning"
-  },
-  {
-   "seq": 3,
    "receivedAt": "2026-12-03T06:11:01.000Z",
    "category": "其他",
    "place": "新竹市北區舊港里",
