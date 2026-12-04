@@ -1,8 +1,8 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-04T09:30:02.242Z",
- "count": 7,
+ "fetchedAt": "2026-12-04T09:40:02.206Z",
+ "count": 5,
  "items": [
   {
    "seq": 1,
@@ -15,42 +15,24 @@
   },
   {
    "seq": 2,
-   "receivedAt": "2026-12-04T08:35:16.000Z",
+   "receivedAt": "2026-12-04T08:11:53.000Z",
    "category": "緊急救護",
-   "place": "新竹市東區國立清華大學風林小徑[光復路二段",
-   "unit": "埔頂分隊",
+   "place": "新竹市香山區五福路二段",
+   "unit": "朝山分隊",
    "status": "已返隊",
    "state": "closed"
   },
   {
    "seq": 3,
-   "receivedAt": "2026-12-04T08:27:52.000Z",
-   "category": "緊急救護",
-   "place": "新竹市香山區牛埔北路",
-   "unit": "香山分隊",
-   "status": "已返隊",
-   "state": "closed"
-  },
-  {
-   "seq": 4,
-   "receivedAt": "2026-12-04T08:11:53.000Z",
-   "category": "緊急救護",
-   "place": "新竹市香山區五福路二段",
-   "unit": "朝山分隊",
-   "status": "返隊中",
-   "state": "returning"
-  },
-  {
-   "seq": 5,
    "receivedAt": "2026-12-04T07:32:47.000Z",
    "category": "其他",
    "place": "新竹市東區研新三路",
    "unit": "委外廠商",
-   "status": "已派遣",
-   "state": "dispatched"
+   "status": "返隊中",
+   "state": "returning"
   },
   {
-   "seq": 6,
+   "seq": 4,
    "receivedAt": "2026-12-04T07:26:29.000Z",
    "category": "緊急救護",
    "place": "新竹市香山區中華路六段",
@@ -59,13 +41,13 @@
    "state": "closed"
   },
   {
-   "seq": 7,
+   "seq": 5,
    "receivedAt": "2026-12-04T06:08:13.000Z",
    "category": "其他",
    "place": "新竹市東區南大路",
    "unit": "委外廠商",
-   "status": "已派遣",
-   "state": "dispatched"
+   "status": "返隊中",
+   "state": "returning"
   }
  ]
 }
