@@ -1,34 +1,34 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-04T01:00:01.970Z",
+ "fetchedAt": "2026-12-04T01:10:01.825Z",
  "count": 4,
  "items": [
   {
    "seq": 1,
+   "receivedAt": "2026-12-04T01:05:36.000Z",
+   "category": "緊急救護",
+   "place": "新竹市東區西大路",
+   "unit": "光復分隊",
+   "status": "已到達",
+   "state": "unknown"
+  },
+  {
+   "seq": 2,
    "receivedAt": "2026-12-04T00:53:53.000Z",
    "category": "緊急救護",
    "place": "新竹市東區寶山路",
    "unit": "明湖分隊",
-   "status": "已出動",
-   "state": "dispatched"
-  },
-  {
-   "seq": 2,
-   "receivedAt": "2026-12-04T00:45:04.000Z",
-   "category": "緊急救護",
-   "place": "新竹市香山區中華路五段",
-   "unit": "朝山分隊",
    "status": "已到達",
    "state": "unknown"
   },
   {
    "seq": 3,
-   "receivedAt": "2026-12-04T00:38:16.000Z",
+   "receivedAt": "2026-12-04T00:45:04.000Z",
    "category": "緊急救護",
-   "place": "新竹市東區園區一路",
-   "unit": "埔頂分隊",
-   "status": "已到達",
+   "place": "新竹市香山區中華路五段",
+   "unit": "朝山分隊",
+   "status": "送醫中",
    "state": "unknown"
   },
   {
@@ -37,8 +37,8 @@
    "category": "緊急救護",
    "place": "新竹市北區東大路四段",
    "unit": "南寮分隊",
-   "status": "送醫中",
-   "state": "unknown"
+   "status": "返隊中",
+   "state": "returning"
   }
  ]
 }
