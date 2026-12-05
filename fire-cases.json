@@ -1,11 +1,20 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-05T15:00:01.588Z",
- "count": 3,
+ "fetchedAt": "2026-12-05T15:10:01.586Z",
+ "count": 4,
  "items": [
   {
    "seq": 1,
+   "receivedAt": "2026-12-05T15:02:52.000Z",
+   "category": "緊急救護",
+   "place": "新竹市東區金山十一街",
+   "unit": "金山分隊",
+   "status": "已出動",
+   "state": "dispatched"
+  },
+  {
+   "seq": 2,
    "receivedAt": "2026-12-05T14:28:23.000Z",
    "category": "緊急救護",
    "place": "新竹市香山區大庄路",
@@ -14,7 +23,7 @@
    "state": "unknown"
   },
   {
-   "seq": 2,
+   "seq": 3,
    "receivedAt": "2026-12-05T09:54:43.000Z",
    "category": "其他",
    "place": "新竹市香山區香檳二街",
@@ -23,7 +32,7 @@
    "state": "dispatched"
   },
   {
-   "seq": 3,
+   "seq": 4,
    "receivedAt": "2026-12-05T09:35:01.000Z",
    "category": "其他",
    "place": "新竹市香山區香檳二街",
