@@ -1,8 +1,8 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-05T06:10:02.185Z",
- "count": 14,
+ "fetchedAt": "2026-12-05T06:20:02.189Z",
+ "count": 13,
  "items": [
   {
    "seq": 1,
@@ -19,8 +19,8 @@
    "category": "緊急救護",
    "place": "新竹市東區南大路",
    "unit": "光復分隊",
-   "status": "已出動",
-   "state": "dispatched"
+   "status": "已到達",
+   "state": "unknown"
   },
   {
    "seq": 3,
@@ -37,8 +37,8 @@
    "category": "緊急救護",
    "place": "新竹市",
    "unit": "埔頂分隊",
-   "status": "已出動",
-   "state": "dispatched"
+   "status": "已到達",
+   "state": "unknown"
   },
   {
    "seq": 6,
@@ -46,8 +46,8 @@
    "category": "火災",
    "place": "新竹市東區美之城",
    "unit": "明湖分隊",
-   "status": "已到達",
-   "state": "unknown"
+   "status": "已返隊",
+   "state": "closed"
   },
   {
    "seq": 5,
@@ -64,8 +64,8 @@
    "category": "緊急救護",
    "place": "新竹市東區田美三街",
    "unit": "三民分隊",
-   "status": "已到院",
-   "state": "unknown"
+   "status": "已返隊",
+   "state": "closed"
   },
   {
    "seq": 8,
@@ -78,15 +78,6 @@
   },
   {
    "seq": 9,
-   "receivedAt": "2026-12-05T04:26:03.000Z",
-   "category": "緊急救護",
-   "place": "新竹市香山區麗山街",
-   "unit": "朝山分隊",
-   "status": "已返隊",
-   "state": "closed"
-  },
-  {
-   "seq": 10,
    "receivedAt": "2026-12-05T04:03:46.000Z",
    "category": "其他",
    "place": "新竹市香山區中華路六段",
@@ -95,7 +86,7 @@
    "state": "dispatched"
   },
   {
-   "seq": 11,
+   "seq": 10,
    "receivedAt": "2026-12-05T03:10:53.000Z",
    "category": "緊急救護",
    "place": "新竹市東區自由路",
@@ -104,7 +95,7 @@
    "state": "closed"
   },
   {
-   "seq": 12,
+   "seq": 11,
    "receivedAt": "2026-12-05T02:21:06.000Z",
    "category": "其他",
    "place": "新竹市香山區牛埔路",
@@ -113,7 +104,7 @@
    "state": "returning"
   },
   {
-   "seq": 13,
+   "seq": 12,
    "receivedAt": "2026-12-05T02:11:59.000Z",
    "category": "緊急救護",
    "place": "新竹市東區明湖路",
@@ -122,7 +113,7 @@
    "state": "closed"
   },
   {
-   "seq": 14,
+   "seq": 13,
    "receivedAt": "2026-12-05T01:45:58.000Z",
    "category": "其他",
    "place": "新竹市香山區浸水街",
