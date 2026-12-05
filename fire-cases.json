@@ -1,20 +1,29 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-05T17:00:01.685Z",
- "count": 3,
+ "fetchedAt": "2026-12-05T17:10:01.684Z",
+ "count": 4,
  "items": [
   {
    "seq": 1,
-   "receivedAt": "2026-12-05T16:52:50.000Z",
+   "receivedAt": "2026-12-05T16:59:34.000Z",
    "category": "緊急救護",
-   "place": "新竹市東區金山八街",
-   "unit": "金山分隊",
+   "place": "新竹市東區東南街",
+   "unit": "光復分隊",
    "status": "已到達",
    "state": "unknown"
   },
   {
    "seq": 2,
+   "receivedAt": "2026-12-05T16:52:50.000Z",
+   "category": "緊急救護",
+   "place": "新竹市東區金山八街",
+   "unit": "金山分隊",
+   "status": "已到院",
+   "state": "unknown"
+  },
+  {
+   "seq": 3,
    "receivedAt": "2026-12-05T16:28:47.000Z",
    "category": "緊急救護",
    "place": "新竹市香山區茄苳路",
@@ -23,7 +32,7 @@
    "state": "unknown"
   },
   {
-   "seq": 3,
+   "seq": 4,
    "receivedAt": "2026-12-05T14:28:23.000Z",
    "category": "緊急救護",
    "place": "新竹市香山區大庄路",
