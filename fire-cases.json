@@ -1,11 +1,29 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-05T06:00:02.190Z",
- "count": 15,
+ "fetchedAt": "2026-12-05T06:10:02.185Z",
+ "count": 14,
  "items": [
   {
    "seq": 1,
+   "receivedAt": "2026-12-05T06:05:49.000Z",
+   "category": "其他",
+   "place": "新竹市東區明湖路",
+   "unit": "委外廠商",
+   "status": "已派遣",
+   "state": "dispatched"
+  },
+  {
+   "seq": 2,
+   "receivedAt": "2026-12-05T06:04:00.000Z",
+   "category": "緊急救護",
+   "place": "新竹市東區南大路",
+   "unit": "光復分隊",
+   "status": "已出動",
+   "state": "dispatched"
+  },
+  {
+   "seq": 3,
    "receivedAt": "2026-12-05T05:54:28.000Z",
    "category": "其他",
    "place": "新竹市香山區中山路",
@@ -14,7 +32,7 @@
    "state": "dispatched"
   },
   {
-   "seq": 2,
+   "seq": 4,
    "receivedAt": "2026-12-05T05:53:14.000Z",
    "category": "緊急救護",
    "place": "新竹市",
@@ -23,7 +41,7 @@
    "state": "dispatched"
   },
   {
-   "seq": 4,
+   "seq": 6,
    "receivedAt": "2026-12-05T05:48:56.000Z",
    "category": "火災",
    "place": "新竹市東區美之城",
@@ -32,7 +50,7 @@
    "state": "unknown"
   },
   {
-   "seq": 3,
+   "seq": 5,
    "receivedAt": "2026-12-05T05:48:39.000Z",
    "category": "緊急救護",
    "place": "新竹市東區光復路一段",
@@ -41,7 +59,7 @@
    "state": "unknown"
   },
   {
-   "seq": 5,
+   "seq": 7,
    "receivedAt": "2026-12-05T05:35:00.000Z",
    "category": "緊急救護",
    "place": "新竹市東區田美三街",
@@ -50,52 +68,25 @@
    "state": "unknown"
   },
   {
-   "seq": 6,
+   "seq": 8,
    "receivedAt": "2026-12-05T05:20:44.000Z",
    "category": "緊急救護",
    "place": "新竹市北區凌雲街",
    "unit": "光復分隊",
-   "status": "返隊中",
-   "state": "returning"
-  },
-  {
-   "seq": 7,
-   "receivedAt": "2026-12-05T05:16:24.000Z",
-   "category": "緊急救護",
-   "place": "新竹市香山區美森街",
-   "unit": "竹光分隊",
-   "status": "已返隊",
-   "state": "closed"
-  },
-  {
-   "seq": 8,
-   "receivedAt": "2026-12-05T05:10:26.000Z",
-   "category": "緊急救護",
-   "place": "新竹市北區湳雅街",
-   "unit": "中山分隊",
    "status": "已返隊",
    "state": "closed"
   },
   {
    "seq": 9,
-   "receivedAt": "2026-12-05T05:04:55.000Z",
+   "receivedAt": "2026-12-05T04:26:03.000Z",
    "category": "緊急救護",
-   "place": "新竹市香山區香村路",
-   "unit": "香山分隊",
+   "place": "新竹市香山區麗山街",
+   "unit": "朝山分隊",
    "status": "已返隊",
    "state": "closed"
   },
   {
    "seq": 10,
-   "receivedAt": "2026-12-05T04:26:03.000Z",
-   "category": "緊急救護",
-   "place": "新竹市香山區麗山街",
-   "unit": "朝山分隊",
-   "status": "返隊中",
-   "state": "returning"
-  },
-  {
-   "seq": 11,
    "receivedAt": "2026-12-05T04:03:46.000Z",
    "category": "其他",
    "place": "新竹市香山區中華路六段",
@@ -104,7 +95,7 @@
    "state": "dispatched"
   },
   {
-   "seq": 12,
+   "seq": 11,
    "receivedAt": "2026-12-05T03:10:53.000Z",
    "category": "緊急救護",
    "place": "新竹市東區自由路",
@@ -113,7 +104,7 @@
    "state": "closed"
   },
   {
-   "seq": 13,
+   "seq": 12,
    "receivedAt": "2026-12-05T02:21:06.000Z",
    "category": "其他",
    "place": "新竹市香山區牛埔路",
@@ -122,7 +113,7 @@
    "state": "returning"
   },
   {
-   "seq": 14,
+   "seq": 13,
    "receivedAt": "2026-12-05T02:11:59.000Z",
    "category": "緊急救護",
    "place": "新竹市東區明湖路",
@@ -131,7 +122,7 @@
    "state": "closed"
   },
   {
-   "seq": 15,
+   "seq": 14,
    "receivedAt": "2026-12-05T01:45:58.000Z",
    "category": "其他",
    "place": "新竹市香山區浸水街",
