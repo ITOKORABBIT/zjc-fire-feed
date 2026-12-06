@@ -1,17 +1,17 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-06T12:40:01.848Z",
- "count": 4,
+ "fetchedAt": "2026-12-06T12:50:01.620Z",
+ "count": 3,
  "items": [
   {
    "seq": 1,
-   "receivedAt": "2026-12-06T12:34:57.000Z",
+   "receivedAt": "2026-12-06T12:43:30.000Z",
    "category": "緊急救護",
-   "place": "新竹市香山區至善街",
-   "unit": "明湖分隊,竹光分隊",
-   "status": "已出動",
-   "state": "dispatched"
+   "place": "新竹市北區光華二街",
+   "unit": "三民分隊",
+   "status": "已到達",
+   "state": "unknown"
   },
   {
    "seq": 2,
@@ -28,17 +28,8 @@
    "category": "緊急救護",
    "place": "新竹市香山區牛埔北路",
    "unit": "香山分隊",
-   "status": "返隊中",
-   "state": "returning"
-  },
-  {
-   "seq": 4,
-   "receivedAt": "2026-12-06T11:31:51.000Z",
-   "category": "緊急救護",
-   "place": "新竹市香山區延平路二段",
-   "unit": "南寮分隊",
-   "status": "已到院",
-   "state": "unknown"
+   "status": "已返隊",
+   "state": "closed"
   }
  ]
 }
