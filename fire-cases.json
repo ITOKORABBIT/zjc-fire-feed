@@ -1,11 +1,29 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-06T03:20:02.177Z",
- "count": 6,
+ "fetchedAt": "2026-12-06T03:30:02.230Z",
+ "count": 8,
  "items": [
   {
    "seq": 1,
+   "receivedAt": "2026-12-06T03:29:10.000Z",
+   "category": "緊急救護",
+   "place": "新竹市北區東大路三段",
+   "unit": "南寮分隊",
+   "status": "已出動",
+   "state": "dispatched"
+  },
+  {
+   "seq": 2,
+   "receivedAt": "2026-12-06T03:20:59.000Z",
+   "category": "緊急救護",
+   "place": "新竹市東區建新路",
+   "unit": "光復分隊",
+   "status": "已到達",
+   "state": "unknown"
+  },
+  {
+   "seq": 3,
    "receivedAt": "2026-12-06T03:18:41.000Z",
    "category": "其他",
    "place": "新竹市東區明湖路",
@@ -14,7 +32,7 @@
    "state": "dispatched"
   },
   {
-   "seq": 2,
+   "seq": 4,
    "receivedAt": "2026-12-06T03:08:12.000Z",
    "category": "緊急救護",
    "place": "新竹市香山區延平路二段",
@@ -23,16 +41,16 @@
    "state": "unknown"
   },
   {
-   "seq": 3,
+   "seq": 5,
    "receivedAt": "2026-12-06T03:07:43.000Z",
    "category": "緊急救護",
    "place": "新竹市香山區元培街",
    "unit": "香山分隊",
-   "status": "已到達",
+   "status": "已到院",
    "state": "unknown"
   },
   {
-   "seq": 4,
+   "seq": 6,
    "receivedAt": "2026-12-06T02:41:30.000Z",
    "category": "緊急救護",
    "place": "新竹市香山區香村路",
@@ -41,16 +59,16 @@
    "state": "unknown"
   },
   {
-   "seq": 5,
+   "seq": 7,
    "receivedAt": "2026-12-06T02:25:11.000Z",
    "category": "緊急救護",
    "place": "新竹市東區建功一路",
    "unit": "埔頂分隊",
-   "status": "已到院",
-   "state": "unknown"
+   "status": "已返隊",
+   "state": "closed"
   },
   {
-   "seq": 6,
+   "seq": 8,
    "receivedAt": "2026-12-06T01:45:09.000Z",
    "category": "緊急救護",
    "place": "新竹市東區西大路",
