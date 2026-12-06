@@ -1,11 +1,20 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-06T06:10:02.513Z",
+ "fetchedAt": "2026-12-06T06:20:02.495Z",
  "count": 5,
  "items": [
   {
    "seq": 1,
+   "receivedAt": "2026-12-06T06:19:15.000Z",
+   "category": "緊急救護",
+   "place": "新竹市東區光復路二段",
+   "unit": "光復分隊",
+   "status": "已出動",
+   "state": "dispatched"
+  },
+  {
+   "seq": 2,
    "receivedAt": "2026-12-06T06:06:26.000Z",
    "category": "緊急救護",
    "place": "新竹市香山區S033元培科大(499.5KW1998組)[新竹市香山區元培街",
@@ -14,22 +23,13 @@
    "state": "dispatched"
   },
   {
-   "seq": 2,
-   "receivedAt": "2026-12-06T05:56:44.000Z",
-   "category": "緊急救護",
-   "place": "新竹市東區民生路",
-   "unit": "三民分隊",
-   "status": "已到達",
-   "state": "unknown"
-  },
-  {
    "seq": 3,
    "receivedAt": "2026-12-06T05:53:35.000Z",
    "category": "緊急救護",
    "place": "新竹市東區南大路",
    "unit": "光復分隊",
-   "status": "已到院",
-   "state": "unknown"
+   "status": "已返隊",
+   "state": "closed"
   },
   {
    "seq": 4,
