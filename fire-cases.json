@@ -1,8 +1,8 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-06T11:20:01.566Z",
- "count": 10,
+ "fetchedAt": "2026-12-06T11:30:01.555Z",
+ "count": 6,
  "items": [
   {
    "seq": 1,
@@ -10,8 +10,8 @@
    "category": "緊急救護",
    "place": "新竹市香山區牛埔東路",
    "unit": "中山分隊",
-   "status": "已派遣",
-   "state": "dispatched"
+   "status": "已到達",
+   "state": "unknown"
   },
   {
    "seq": 2,
@@ -37,8 +37,8 @@
    "category": "緊急救護",
    "place": "新竹市東區中華路二段",
    "unit": "香山分隊",
-   "status": "已到院",
-   "state": "unknown"
+   "status": "返隊中",
+   "state": "returning"
   },
   {
    "seq": 5,
@@ -46,47 +46,11 @@
    "category": "緊急救護",
    "place": "新竹市東區中華路一段",
    "unit": "光復分隊",
-   "status": "返隊中",
-   "state": "returning"
+   "status": "已返隊",
+   "state": "closed"
   },
   {
    "seq": 6,
-   "receivedAt": "2026-12-06T10:34:18.000Z",
-   "category": "緊急救護",
-   "place": "新竹市東區東門街",
-   "unit": "中山分隊",
-   "status": "已返隊",
-   "state": "closed"
-  },
-  {
-   "seq": 7,
-   "receivedAt": "2026-12-06T10:33:35.000Z",
-   "category": "緊急救護",
-   "place": "新竹市北區新竹市北區舊社國民小學[金竹路",
-   "unit": "三民分隊",
-   "status": "已返隊",
-   "state": "closed"
-  },
-  {
-   "seq": 8,
-   "receivedAt": "2026-12-06T10:14:29.000Z",
-   "category": "緊急救護",
-   "place": "新竹市北區和平路",
-   "unit": "竹光分隊",
-   "status": "已返隊",
-   "state": "closed"
-  },
-  {
-   "seq": 9,
-   "receivedAt": "2026-12-06T09:36:53.000Z",
-   "category": "緊急救護",
-   "place": "新竹市北區中正路",
-   "unit": "竹光分隊",
-   "status": "已返隊",
-   "state": "closed"
-  },
-  {
-   "seq": 10,
    "receivedAt": "2026-12-06T05:10:40.000Z",
    "category": "其他",
    "place": "新竹市東區公道五路三段",
