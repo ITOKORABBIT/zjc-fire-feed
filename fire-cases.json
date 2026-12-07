@@ -1,20 +1,29 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-07T00:30:01.800Z",
- "count": 12,
+ "fetchedAt": "2026-12-07T00:40:01.821Z",
+ "count": 13,
  "items": [
   {
    "seq": 1,
+   "receivedAt": "2026-12-07T00:30:50.000Z",
+   "category": "緊急救護",
+   "place": "新竹市東區明湖路",
+   "unit": "竹光分隊",
+   "status": "已出動",
+   "state": "dispatched"
+  },
+  {
+   "seq": 2,
    "receivedAt": "2026-12-07T00:12:56.000Z",
    "category": "緊急救護",
    "place": "新竹市東區埔頂路",
    "unit": "埔頂分隊",
-   "status": "已到達",
+   "status": "送醫中",
    "state": "unknown"
   },
   {
-   "seq": 3,
+   "seq": 4,
    "receivedAt": "2026-12-07T00:07:40.000Z",
    "category": "緊急救護",
    "place": "新竹市北區延平路三段和延平路三段",
@@ -23,7 +32,7 @@
    "state": "unknown"
   },
   {
-   "seq": 2,
+   "seq": 3,
    "receivedAt": "2026-12-07T00:06:57.000Z",
    "category": "緊急救護",
    "place": "新竹市東區建中路",
@@ -32,25 +41,25 @@
    "state": "unknown"
   },
   {
-   "seq": 4,
+   "seq": 5,
    "receivedAt": "2026-12-06T23:54:29.000Z",
    "category": "緊急救護",
    "place": "新竹市東區食品路",
    "unit": "香山分隊",
-   "status": "已到院",
-   "state": "unknown"
+   "status": "返隊中",
+   "state": "returning"
   },
   {
-   "seq": 5,
+   "seq": 6,
    "receivedAt": "2026-12-06T23:49:09.000Z",
    "category": "緊急救護",
    "place": "新竹市東區慈雲路",
    "unit": "中山分隊",
-   "status": "已到院",
-   "state": "unknown"
+   "status": "已返隊",
+   "state": "closed"
   },
   {
-   "seq": 6,
+   "seq": 7,
    "receivedAt": "2026-12-06T23:45:42.000Z",
    "category": "緊急救護",
    "place": "新竹市東區博愛街",
@@ -59,25 +68,25 @@
    "state": "unknown"
   },
   {
-   "seq": 7,
+   "seq": 8,
    "receivedAt": "2026-12-06T23:42:30.000Z",
    "category": "緊急救護",
    "place": "新竹市東區東南街",
    "unit": "明湖分隊",
-   "status": "已到院",
-   "state": "unknown"
+   "status": "已返隊",
+   "state": "closed"
   },
   {
-   "seq": 8,
+   "seq": 9,
    "receivedAt": "2026-12-06T23:24:31.000Z",
    "category": "緊急救護",
    "place": "新竹市東區東南街",
    "unit": "金山分隊",
-   "status": "返隊中",
-   "state": "returning"
+   "status": "已返隊",
+   "state": "closed"
   },
   {
-   "seq": 9,
+   "seq": 10,
    "receivedAt": "2026-12-06T23:23:48.000Z",
    "category": "火災",
    "place": "新竹市北區海濱路",
@@ -86,7 +95,7 @@
    "state": "dispatched"
   },
   {
-   "seq": 10,
+   "seq": 11,
    "receivedAt": "2026-12-06T23:07:53.000Z",
    "category": "緊急救護",
    "place": "新竹市東區光復路二段",
@@ -95,7 +104,7 @@
    "state": "closed"
   },
   {
-   "seq": 11,
+   "seq": 12,
    "receivedAt": "2026-12-06T22:36:04.000Z",
    "category": "火災",
    "place": "新竹市東區學府路",
@@ -104,7 +113,7 @@
    "state": "returning"
   },
   {
-   "seq": 12,
+   "seq": 13,
    "receivedAt": "2026-12-06T20:10:20.000Z",
    "category": "緊急救護",
    "place": "新竹市東區明湖路",
