@@ -1,15 +1,15 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-07T00:10:01.872Z",
+ "fetchedAt": "2026-12-07T00:20:01.792Z",
  "count": 12,
  "items": [
   {
    "seq": 1,
-   "receivedAt": "2026-12-07T00:08:38.000Z",
+   "receivedAt": "2026-12-07T00:12:56.000Z",
    "category": "緊急救護",
-   "place": "新竹市北區東大路三段",
-   "unit": "南寮分隊",
+   "place": "新竹市東區埔頂路",
+   "unit": "埔頂分隊",
    "status": "已出動",
    "state": "dispatched"
   },
@@ -28,8 +28,8 @@
    "category": "緊急救護",
    "place": "新竹市東區建中路",
    "unit": "金山分隊",
-   "status": "已派遣",
-   "state": "dispatched"
+   "status": "已到達",
+   "state": "unknown"
   },
   {
    "seq": 4,
@@ -37,7 +37,7 @@
    "category": "緊急救護",
    "place": "新竹市東區食品路",
    "unit": "香山分隊",
-   "status": "送醫中",
+   "status": "已到院",
    "state": "unknown"
   },
   {
@@ -46,7 +46,7 @@
    "category": "緊急救護",
    "place": "新竹市東區慈雲路",
    "unit": "中山分隊",
-   "status": "已到達",
+   "status": "已到院",
    "state": "unknown"
   },
   {
@@ -73,8 +73,8 @@
    "category": "緊急救護",
    "place": "新竹市東區東南街",
    "unit": "金山分隊",
-   "status": "已到院",
-   "state": "unknown"
+   "status": "返隊中",
+   "state": "returning"
   },
   {
    "seq": 9,
@@ -91,8 +91,8 @@
    "category": "緊急救護",
    "place": "新竹市東區光復路二段",
    "unit": "竹光分隊",
-   "status": "已到院",
-   "state": "unknown"
+   "status": "已返隊",
+   "state": "closed"
   },
   {
    "seq": 11,
