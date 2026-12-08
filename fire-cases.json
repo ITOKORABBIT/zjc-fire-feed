@@ -1,8 +1,8 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-08T16:00:01.989Z",
- "count": 8,
+ "fetchedAt": "2026-12-08T16:10:01.951Z",
+ "count": 2,
  "items": [
   {
    "seq": 1,
@@ -18,60 +18,6 @@
    "receivedAt": "2026-12-08T14:17:58.000Z",
    "category": "其他",
    "place": "新竹市東區世傑路",
-   "unit": "委外廠商",
-   "status": "已派遣",
-   "state": "dispatched"
-  },
-  {
-   "seq": 3,
-   "receivedAt": "2026-12-08T10:45:42.000Z",
-   "category": "其他",
-   "place": "新竹市香山區中華路六段",
-   "unit": "委外廠商",
-   "status": "返隊中",
-   "state": "returning"
-  },
-  {
-   "seq": 4,
-   "receivedAt": "2026-12-08T08:16:17.000Z",
-   "category": "其他",
-   "place": "新竹市北區北大路",
-   "unit": "委外廠商",
-   "status": "返隊中",
-   "state": "returning"
-  },
-  {
-   "seq": 5,
-   "receivedAt": "2026-12-08T06:31:20.000Z",
-   "category": "其他",
-   "place": "新竹市東區力行路",
-   "unit": "委外廠商",
-   "status": "返隊中",
-   "state": "returning"
-  },
-  {
-   "seq": 6,
-   "receivedAt": "2026-12-08T06:20:05.000Z",
-   "category": "其他",
-   "place": "新竹市北區東大路二段",
-   "unit": "委外廠商",
-   "status": "返隊中",
-   "state": "returning"
-  },
-  {
-   "seq": 7,
-   "receivedAt": "2026-12-08T02:48:00.000Z",
-   "category": "其他",
-   "place": "新竹市東區學府路",
-   "unit": "委外廠商",
-   "status": "返隊中",
-   "state": "returning"
-  },
-  {
-   "seq": 8,
-   "receivedAt": "2026-12-08T02:43:51.000Z",
-   "category": "其他",
-   "place": "新竹市東區光復路一段",
    "unit": "委外廠商",
    "status": "返隊中",
    "state": "returning"
