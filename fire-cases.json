@@ -1,11 +1,20 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-09T11:10:01.785Z",
- "count": 8,
+ "fetchedAt": "2026-12-09T11:20:01.791Z",
+ "count": 9,
  "items": [
   {
    "seq": 1,
+   "receivedAt": "2026-12-09T11:15:44.000Z",
+   "category": "緊急救護",
+   "place": "新竹市北區東大路三段",
+   "unit": "南寮分隊",
+   "status": "已出動",
+   "state": "dispatched"
+  },
+  {
+   "seq": 2,
    "receivedAt": "2026-12-09T11:00:55.000Z",
    "category": "緊急救護",
    "place": "新竹市北區武陵路",
@@ -14,7 +23,7 @@
    "state": "unknown"
   },
   {
-   "seq": 2,
+   "seq": 3,
    "receivedAt": "2026-12-09T10:40:31.000Z",
    "category": "緊急救護",
    "place": "新竹市東區光復路一段",
@@ -23,16 +32,16 @@
    "state": "closed"
   },
   {
-   "seq": 3,
+   "seq": 4,
    "receivedAt": "2026-12-09T10:23:56.000Z",
    "category": "緊急救護",
    "place": "新竹市北區崧嶺路",
    "unit": "明湖分隊",
-   "status": "已到院",
-   "state": "unknown"
+   "status": "返隊中",
+   "state": "returning"
   },
   {
-   "seq": 4,
+   "seq": 5,
    "receivedAt": "2026-12-09T10:07:54.000Z",
    "category": "緊急救護",
    "place": "新竹市東區建新路",
@@ -41,7 +50,7 @@
    "state": "closed"
   },
   {
-   "seq": 5,
+   "seq": 6,
    "receivedAt": "2026-12-09T09:59:58.000Z",
    "category": "緊急救護",
    "place": "新竹市北區武陵路",
@@ -50,7 +59,7 @@
    "state": "closed"
   },
   {
-   "seq": 6,
+   "seq": 7,
    "receivedAt": "2026-12-09T09:26:38.000Z",
    "category": "緊急救護",
    "place": "新竹市東區南大路",
@@ -59,7 +68,7 @@
    "state": "closed"
   },
   {
-   "seq": 7,
+   "seq": 8,
    "receivedAt": "2026-12-09T09:04:56.000Z",
    "category": "緊急救護",
    "place": "新竹市東區關新路",
@@ -68,7 +77,7 @@
    "state": "closed"
   },
   {
-   "seq": 8,
+   "seq": 9,
    "receivedAt": "2026-12-09T08:51:59.000Z",
    "category": "緊急救護",
    "place": "新竹市東區大學路",
