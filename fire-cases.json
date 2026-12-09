@@ -1,11 +1,20 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-09T10:20:01.739Z",
- "count": 10,
+ "fetchedAt": "2026-12-09T10:30:01.760Z",
+ "count": 11,
  "items": [
   {
    "seq": 1,
+   "receivedAt": "2026-12-09T10:23:56.000Z",
+   "category": "緊急救護",
+   "place": "新竹市北區崧嶺路",
+   "unit": "明湖分隊",
+   "status": "已出動",
+   "state": "dispatched"
+  },
+  {
+   "seq": 2,
    "receivedAt": "2026-12-09T10:07:54.000Z",
    "category": "緊急救護",
    "place": "新竹市東區建新路",
@@ -14,34 +23,34 @@
    "state": "unknown"
   },
   {
-   "seq": 2,
+   "seq": 3,
    "receivedAt": "2026-12-09T09:59:58.000Z",
    "category": "緊急救護",
    "place": "新竹市北區武陵路",
    "unit": "三民分隊",
-   "status": "已到達",
+   "status": "送醫中",
    "state": "unknown"
   },
   {
-   "seq": 3,
+   "seq": 4,
    "receivedAt": "2026-12-09T09:35:27.000Z",
    "category": "緊急救護",
    "place": "新竹市香山區牛埔北路",
    "unit": "竹光分隊",
-   "status": "返隊中",
-   "state": "returning"
+   "status": "已返隊",
+   "state": "closed"
   },
   {
-   "seq": 4,
+   "seq": 5,
    "receivedAt": "2026-12-09T09:26:38.000Z",
    "category": "緊急救護",
    "place": "新竹市東區南大路",
    "unit": "光復分隊",
-   "status": "返隊中",
-   "state": "returning"
+   "status": "已返隊",
+   "state": "closed"
   },
   {
-   "seq": 5,
+   "seq": 6,
    "receivedAt": "2026-12-09T09:16:47.000Z",
    "category": "緊急救護",
    "place": "新竹市香山區香北一路",
@@ -50,7 +59,7 @@
    "state": "closed"
   },
   {
-   "seq": 6,
+   "seq": 7,
    "receivedAt": "2026-12-09T09:04:56.000Z",
    "category": "緊急救護",
    "place": "新竹市東區關新路",
@@ -59,7 +68,7 @@
    "state": "closed"
   },
   {
-   "seq": 7,
+   "seq": 8,
    "receivedAt": "2026-12-09T09:04:35.000Z",
    "category": "緊急救護",
    "place": "新竹市香山區中華路六段",
@@ -68,7 +77,7 @@
    "state": "closed"
   },
   {
-   "seq": 8,
+   "seq": 9,
    "receivedAt": "2026-12-09T08:51:59.000Z",
    "category": "緊急救護",
    "place": "新竹市東區大學路",
@@ -77,7 +86,7 @@
    "state": "closed"
   },
   {
-   "seq": 9,
+   "seq": 10,
    "receivedAt": "2026-12-09T07:47:17.000Z",
    "category": "緊急救護",
    "place": "新竹市東區中央路",
@@ -86,7 +95,7 @@
    "state": "closed"
   },
   {
-   "seq": 10,
+   "seq": 11,
    "receivedAt": "2026-12-09T07:28:46.000Z",
    "category": "緊急救護",
    "place": "新竹市東區光復路二段",
