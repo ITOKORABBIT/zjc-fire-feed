@@ -1,8 +1,8 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-09T13:40:01.892Z",
- "count": 9,
+ "fetchedAt": "2026-12-09T13:50:02.204Z",
+ "count": 5,
  "items": [
   {
    "seq": 1,
@@ -10,8 +10,8 @@
    "category": "緊急救護",
    "place": "新竹市香山區中華路六段",
    "unit": "朝山分隊",
-   "status": "已到達",
-   "state": "unknown"
+   "status": "返隊中",
+   "state": "returning"
   },
   {
    "seq": 2,
@@ -24,24 +24,6 @@
   },
   {
    "seq": 3,
-   "receivedAt": "2026-12-09T12:32:39.000Z",
-   "category": "緊急救護",
-   "place": "新竹市北區東大路二段",
-   "unit": "竹光分隊",
-   "status": "已出動",
-   "state": "dispatched"
-  },
-  {
-   "seq": 4,
-   "receivedAt": "2026-12-09T12:30:58.000Z",
-   "category": "緊急救護",
-   "place": "新竹市東區光華街",
-   "unit": "三民分隊",
-   "status": "已返隊",
-   "state": "closed"
-  },
-  {
-   "seq": 5,
    "receivedAt": "2026-12-09T11:44:50.000Z",
    "category": "火災",
    "place": "新竹市香山區東香路二段",
@@ -50,16 +32,7 @@
    "state": "closed"
   },
   {
-   "seq": 6,
-   "receivedAt": "2026-12-09T11:15:44.000Z",
-   "category": "緊急救護",
-   "place": "新竹市北區東大路三段",
-   "unit": "南寮分隊",
-   "status": "已返隊",
-   "state": "closed"
-  },
-  {
-   "seq": 7,
+   "seq": 4,
    "receivedAt": "2026-12-09T11:00:55.000Z",
    "category": "緊急救護",
    "place": "新竹市北區武陵路",
@@ -68,20 +41,11 @@
    "state": "closed"
   },
   {
-   "seq": 8,
+   "seq": 5,
    "receivedAt": "2026-12-09T09:59:58.000Z",
    "category": "緊急救護",
    "place": "新竹市北區武陵路",
    "unit": "三民分隊",
-   "status": "已返隊",
-   "state": "closed"
-  },
-  {
-   "seq": 9,
-   "receivedAt": "2026-12-09T08:51:59.000Z",
-   "category": "緊急救護",
-   "place": "新竹市東區大學路",
-   "unit": "埔頂分隊",
    "status": "已返隊",
    "state": "closed"
   }
