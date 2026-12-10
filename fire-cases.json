@@ -1,20 +1,29 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-10T01:20:02.380Z",
- "count": 4,
+ "fetchedAt": "2026-12-10T01:30:02.394Z",
+ "count": 5,
  "items": [
   {
    "seq": 1,
-   "receivedAt": "2026-12-10T01:13:53.000Z",
+   "receivedAt": "2026-12-10T01:28:38.000Z",
    "category": "緊急救護",
-   "place": "新竹市東區寶山路",
-   "unit": "明湖分隊",
-   "status": "已出動",
+   "place": "新竹市北區鐵道路二段",
+   "unit": "三民分隊",
+   "status": "已派遣",
    "state": "dispatched"
   },
   {
    "seq": 2,
+   "receivedAt": "2026-12-10T01:13:53.000Z",
+   "category": "緊急救護",
+   "place": "新竹市東區寶山路",
+   "unit": "明湖分隊",
+   "status": "送醫中",
+   "state": "unknown"
+  },
+  {
+   "seq": 3,
    "receivedAt": "2026-12-10T01:09:45.000Z",
    "category": "緊急救護",
    "place": "新竹市東區埔頂路",
@@ -23,22 +32,22 @@
    "state": "unknown"
   },
   {
-   "seq": 3,
+   "seq": 4,
    "receivedAt": "2026-12-10T00:34:39.000Z",
    "category": "緊急救護",
    "place": "新竹市東區東光路",
    "unit": "光復分隊",
-   "status": "已到院",
-   "state": "unknown"
+   "status": "返隊中",
+   "state": "returning"
   },
   {
-   "seq": 4,
+   "seq": 5,
    "receivedAt": "2026-12-10T00:21:53.000Z",
    "category": "緊急救護",
    "place": "新竹市東區大學路和光復路二段",
    "unit": "埔頂分隊",
-   "status": "已到院",
-   "state": "unknown"
+   "status": "返隊中",
+   "state": "returning"
   }
  ]
 }
