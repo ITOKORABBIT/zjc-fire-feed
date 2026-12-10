@@ -1,29 +1,38 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-10T03:30:01.519Z",
- "count": 7,
+ "fetchedAt": "2026-12-10T03:40:01.524Z",
+ "count": 8,
  "items": [
   {
    "seq": 1,
+   "receivedAt": "2026-12-10T03:34:27.000Z",
+   "category": "緊急救護",
+   "place": "新竹市北區北新街",
+   "unit": "香山分隊",
+   "status": "已出動",
+   "state": "dispatched"
+  },
+  {
+   "seq": 2,
    "receivedAt": "2026-12-10T03:03:26.000Z",
    "category": "緊急救護",
    "place": "新竹市北區東大路三段",
    "unit": "南寮分隊",
-   "status": "送醫中",
-   "state": "unknown"
-  },
-  {
-   "seq": 2,
-   "receivedAt": "2026-12-10T02:50:29.000Z",
-   "category": "緊急救護",
-   "place": "新竹市東區光復路二段",
-   "unit": "光復分隊",
    "status": "返隊中",
    "state": "returning"
   },
   {
    "seq": 3,
+   "receivedAt": "2026-12-10T02:50:29.000Z",
+   "category": "緊急救護",
+   "place": "新竹市東區光復路二段",
+   "unit": "光復分隊",
+   "status": "已返隊",
+   "state": "closed"
+  },
+  {
+   "seq": 4,
    "receivedAt": "2026-12-10T02:41:59.000Z",
    "category": "緊急救護",
    "place": "新竹市北區西大路",
@@ -32,16 +41,16 @@
    "state": "closed"
   },
   {
-   "seq": 4,
+   "seq": 5,
    "receivedAt": "2026-12-10T02:37:59.000Z",
    "category": "緊急救護",
    "place": "新竹市香山區AED(091元培光輝大樓)03[新竹市香山區元培街",
    "unit": "朝山分隊",
-   "status": "已到院",
-   "state": "unknown"
+   "status": "返隊中",
+   "state": "returning"
   },
   {
-   "seq": 5,
+   "seq": 6,
    "receivedAt": "2026-12-10T02:25:51.000Z",
    "category": "緊急救護",
    "place": "新竹市東區新安路",
@@ -50,7 +59,7 @@
    "state": "closed"
   },
   {
-   "seq": 6,
+   "seq": 7,
    "receivedAt": "2026-12-10T01:44:15.000Z",
    "category": "緊急救護",
    "place": "新竹市東區新安路",
@@ -59,7 +68,7 @@
    "state": "closed"
   },
   {
-   "seq": 7,
+   "seq": 8,
    "receivedAt": "2026-12-10T00:21:53.000Z",
    "category": "緊急救護",
    "place": "新竹市東區大學路和光復路二段",
