@@ -1,42 +1,87 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-10T04:00:01.579Z",
- "count": 4,
+ "fetchedAt": "2026-12-10T04:50:01.519Z",
+ "count": 9,
  "items": [
   {
    "seq": 1,
-   "receivedAt": "2026-12-10T03:56:52.000Z",
+   "receivedAt": "2026-12-10T04:29:33.000Z",
    "category": "緊急救護",
-   "place": "新竹市東區公道五路二段",
-   "unit": "埔頂分隊",
+   "place": "新竹市東區信義街",
+   "unit": "三民分隊",
    "status": "已出動",
    "state": "dispatched"
   },
   {
    "seq": 2,
-   "receivedAt": "2026-12-10T03:34:27.000Z",
-   "category": "緊急救護",
-   "place": "新竹市北區北新街",
-   "unit": "香山分隊",
-   "status": "已到院",
-   "state": "unknown"
+   "receivedAt": "2026-12-10T04:15:40.000Z",
+   "category": "其他",
+   "place": "新竹市東區光復路二段",
+   "unit": "委外廠商",
+   "status": "已派遣",
+   "state": "dispatched"
   },
   {
-   "seq": 3,
-   "receivedAt": "2026-12-10T02:41:59.000Z",
-   "category": "緊急救護",
-   "place": "新竹市北區西大路",
-   "unit": "竹光分隊",
+   "seq": 5,
+   "receivedAt": "2026-12-10T04:15:28.000Z",
+   "category": "其他",
+   "place": "新竹市東區明湖路",
+   "unit": "明湖分隊",
    "status": "已返隊",
    "state": "closed"
   },
   {
-   "seq": 4,
-   "receivedAt": "2026-12-10T02:37:59.000Z",
+   "seq": 3,
+   "receivedAt": "2026-12-10T04:13:48.000Z",
    "category": "緊急救護",
-   "place": "新竹市香山區AED(091元培光輝大樓)03[新竹市香山區元培街",
+   "place": "新竹市東區武昌街",
+   "unit": "中山分隊",
+   "status": "已出動",
+   "state": "dispatched"
+  },
+  {
+   "seq": 4,
+   "receivedAt": "2026-12-10T04:12:51.000Z",
+   "category": "緊急救護",
+   "place": "新竹市東區東山街",
+   "unit": "光復分隊",
+   "status": "送醫中",
+   "state": "unknown"
+  },
+  {
+   "seq": 6,
+   "receivedAt": "2026-12-10T04:06:50.000Z",
+   "category": "緊急救護",
+   "place": "新竹市北區竹文街",
+   "unit": "竹光分隊",
+   "status": "已到達",
+   "state": "unknown"
+  },
+  {
+   "seq": 7,
+   "receivedAt": "2026-12-10T04:05:03.000Z",
+   "category": "緊急救護",
+   "place": "新竹市香山區內湖路",
    "unit": "朝山分隊",
+   "status": "已出動",
+   "state": "dispatched"
+  },
+  {
+   "seq": 8,
+   "receivedAt": "2026-12-10T03:56:52.000Z",
+   "category": "緊急救護",
+   "place": "新竹市東區公道五路二段",
+   "unit": "埔頂分隊",
+   "status": "已返隊",
+   "state": "closed"
+  },
+  {
+   "seq": 9,
+   "receivedAt": "2026-12-10T02:41:59.000Z",
+   "category": "緊急救護",
+   "place": "新竹市北區西大路",
+   "unit": "竹光分隊",
    "status": "已返隊",
    "state": "closed"
   }
