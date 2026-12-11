@@ -1,11 +1,20 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-11T21:00:02.145Z",
- "count": 2,
+ "fetchedAt": "2026-12-11T21:10:02.161Z",
+ "count": 3,
  "items": [
   {
    "seq": 1,
+   "receivedAt": "2026-12-11T21:07:42.000Z",
+   "category": "緊急救護",
+   "place": "新竹市東區中央路",
+   "unit": "中山分隊",
+   "status": "已派遣",
+   "state": "dispatched"
+  },
+  {
+   "seq": 2,
    "receivedAt": "2026-12-11T20:28:10.000Z",
    "category": "緊急救護",
    "place": "新竹市北區武陵路",
@@ -14,7 +23,7 @@
    "state": "returning"
   },
   {
-   "seq": 2,
+   "seq": 3,
    "receivedAt": "2026-12-11T15:54:14.000Z",
    "category": "緊急救護",
    "place": "新竹市東區文化街",
