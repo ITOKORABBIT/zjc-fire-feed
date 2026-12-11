@@ -1,29 +1,11 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-11T17:40:05.107Z",
- "count": 3,
+ "fetchedAt": "2026-12-11T17:50:01.970Z",
+ "count": 1,
  "items": [
   {
    "seq": 1,
-   "receivedAt": "2026-12-11T17:25:26.000Z",
-   "category": "緊急救護",
-   "place": "新竹市北區中正路和水田街",
-   "unit": "中山分隊",
-   "status": "已返隊",
-   "state": "closed"
-  },
-  {
-   "seq": 2,
-   "receivedAt": "2026-12-11T16:49:38.000Z",
-   "category": "緊急救護",
-   "place": "新竹市東區東光路",
-   "unit": "光復分隊",
-   "status": "已返隊",
-   "state": "closed"
-  },
-  {
-   "seq": 3,
    "receivedAt": "2026-12-11T15:54:14.000Z",
    "category": "緊急救護",
    "place": "新竹市東區文化街",
