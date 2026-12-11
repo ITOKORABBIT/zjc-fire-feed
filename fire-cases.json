@@ -1,20 +1,29 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-11T11:50:01.732Z",
+ "fetchedAt": "2026-12-11T12:00:01.970Z",
  "count": 8,
  "items": [
   {
    "seq": 1,
+   "receivedAt": "2026-12-11T11:52:53.000Z",
+   "category": "緊急救護",
+   "place": "新竹市北區武陵路",
+   "unit": "三民分隊",
+   "status": "已到達",
+   "state": "unknown"
+  },
+  {
+   "seq": 2,
    "receivedAt": "2026-12-11T11:46:49.000Z",
    "category": "其他",
    "place": "新竹市香山區虎林街",
    "unit": "竹光分隊",
-   "status": "已出動",
-   "state": "dispatched"
+   "status": "已到達",
+   "state": "unknown"
   },
   {
-   "seq": 2,
+   "seq": 3,
    "receivedAt": "2026-12-11T11:33:47.000Z",
    "category": "緊急救護",
    "place": "新竹市東區國一南下96.2公里",
@@ -23,31 +32,22 @@
    "state": "unknown"
   },
   {
-   "seq": 3,
+   "seq": 4,
    "receivedAt": "2026-12-11T11:32:54.000Z",
    "category": "緊急救護",
    "place": "新竹市東區牛埔東路",
    "unit": "竹光分隊,香山分隊",
-   "status": "已到達",
+   "status": "已到院",
    "state": "unknown"
   },
   {
-   "seq": 4,
+   "seq": 5,
    "receivedAt": "2026-12-11T11:28:33.000Z",
    "category": "其他",
    "place": "新竹市東區復興路",
    "unit": "委外廠商",
    "status": "已派遣",
    "state": "dispatched"
-  },
-  {
-   "seq": 5,
-   "receivedAt": "2026-12-11T10:41:59.000Z",
-   "category": "緊急救護",
-   "place": "新竹市東區明湖路",
-   "unit": "明湖分隊",
-   "status": "已到院",
-   "state": "unknown"
   },
   {
    "seq": 6,
