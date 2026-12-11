@@ -1,8 +1,8 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-11T12:30:01.779Z",
- "count": 7,
+ "fetchedAt": "2026-12-11T12:40:01.764Z",
+ "count": 6,
  "items": [
   {
    "seq": 1,
@@ -10,7 +10,7 @@
    "category": "緊急救護",
    "place": "新竹市東區學府路",
    "unit": "光復分隊",
-   "status": "已到達",
+   "status": "送醫中",
    "state": "unknown"
   },
   {
@@ -33,15 +33,6 @@
   },
   {
    "seq": 4,
-   "receivedAt": "2026-12-11T11:32:54.000Z",
-   "category": "緊急救護",
-   "place": "新竹市東區牛埔東路",
-   "unit": "竹光分隊,香山分隊",
-   "status": "返隊中",
-   "state": "returning"
-  },
-  {
-   "seq": 5,
    "receivedAt": "2026-12-11T11:28:33.000Z",
    "category": "其他",
    "place": "新竹市東區復興路",
@@ -50,7 +41,7 @@
    "state": "dispatched"
   },
   {
-   "seq": 6,
+   "seq": 5,
    "receivedAt": "2026-12-11T06:43:25.000Z",
    "category": "其他",
    "place": "新竹市東區明湖路",
@@ -59,7 +50,7 @@
    "state": "dispatched"
   },
   {
-   "seq": 7,
+   "seq": 6,
    "receivedAt": "2026-12-11T06:05:13.000Z",
    "category": "其他",
    "place": "新竹市香山區經國路三段",
