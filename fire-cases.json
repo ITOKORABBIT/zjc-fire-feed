@@ -1,11 +1,20 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-11T10:40:01.701Z",
- "count": 7,
+ "fetchedAt": "2026-12-11T10:50:02.341Z",
+ "count": 8,
  "items": [
   {
    "seq": 1,
+   "receivedAt": "2026-12-11T10:41:59.000Z",
+   "category": "緊急救護",
+   "place": "新竹市東區明湖路",
+   "unit": "明湖分隊",
+   "status": "已到達",
+   "state": "unknown"
+  },
+  {
+   "seq": 2,
    "receivedAt": "2026-12-11T10:15:57.000Z",
    "category": "緊急救護",
    "place": "新竹市東區埔頂二路",
@@ -14,16 +23,16 @@
    "state": "unknown"
   },
   {
-   "seq": 2,
+   "seq": 3,
    "receivedAt": "2026-12-11T10:11:07.000Z",
    "category": "緊急救護",
    "place": "新竹市東區南大路",
    "unit": "光復分隊",
-   "status": "送醫中",
+   "status": "已到院",
    "state": "unknown"
   },
   {
-   "seq": 3,
+   "seq": 4,
    "receivedAt": "2026-12-11T10:07:44.000Z",
    "category": "火災",
    "place": "新竹市香山區柯湳一街",
@@ -32,16 +41,16 @@
    "state": "dispatched"
   },
   {
-   "seq": 4,
+   "seq": 5,
    "receivedAt": "2026-12-11T09:53:39.000Z",
    "category": "緊急救護",
    "place": "新竹市東區民享街",
    "unit": "埔頂分隊",
-   "status": "返隊中",
-   "state": "returning"
+   "status": "已返隊",
+   "state": "closed"
   },
   {
-   "seq": 5,
+   "seq": 6,
    "receivedAt": "2026-12-11T09:24:23.000Z",
    "category": "緊急救護",
    "place": "新竹市東區水利路",
@@ -50,7 +59,7 @@
    "state": "closed"
   },
   {
-   "seq": 6,
+   "seq": 7,
    "receivedAt": "2026-12-11T06:43:25.000Z",
    "category": "其他",
    "place": "新竹市東區明湖路",
@@ -59,7 +68,7 @@
    "state": "dispatched"
   },
   {
-   "seq": 7,
+   "seq": 8,
    "receivedAt": "2026-12-11T06:05:13.000Z",
    "category": "其他",
    "place": "新竹市香山區經國路三段",
