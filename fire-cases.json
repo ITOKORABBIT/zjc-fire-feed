@@ -1,47 +1,56 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-12T06:10:02.002Z",
+ "fetchedAt": "2026-12-12T06:20:01.589Z",
  "count": 10,
  "items": [
   {
    "seq": 1,
+   "receivedAt": "2026-12-12T06:18:04.000Z",
+   "category": "緊急救護",
+   "place": "新竹市東區關新二街",
+   "unit": "金山分隊",
+   "status": "已派遣",
+   "state": "dispatched"
+  },
+  {
+   "seq": 2,
    "receivedAt": "2026-12-12T06:06:20.000Z",
    "category": "緊急救護",
    "place": "新竹市北區",
    "unit": "明湖分隊",
-   "status": "已到達",
-   "state": "unknown"
+   "status": "已返隊",
+   "state": "closed"
   },
   {
-   "seq": 2,
+   "seq": 3,
    "receivedAt": "2026-12-12T05:59:53.000Z",
    "category": "緊急救護",
    "place": "新竹市香山區東華路",
    "unit": "朝山分隊",
-   "status": "已出動",
-   "state": "dispatched"
-  },
-  {
-   "seq": 3,
-   "receivedAt": "2026-12-12T05:53:35.000Z",
-   "category": "緊急救護",
-   "place": "新竹市東區關新二街",
-   "unit": "金山分隊",
    "status": "已到達",
    "state": "unknown"
   },
   {
    "seq": 4,
+   "receivedAt": "2026-12-12T05:53:35.000Z",
+   "category": "緊急救護",
+   "place": "新竹市東區關新二街",
+   "unit": "金山分隊",
+   "status": "已返隊",
+   "state": "closed"
+  },
+  {
+   "seq": 5,
    "receivedAt": "2026-12-12T05:47:03.000Z",
    "category": "緊急救護",
    "place": "新竹市北區光華東街",
    "unit": "光復分隊",
-   "status": "送醫中",
+   "status": "已到院",
    "state": "unknown"
   },
   {
-   "seq": 5,
+   "seq": 6,
    "receivedAt": "2026-12-12T05:36:06.000Z",
    "category": "其他",
    "place": "新竹市東區國華街",
@@ -50,7 +59,7 @@
    "state": "dispatched"
   },
   {
-   "seq": 6,
+   "seq": 7,
    "receivedAt": "2026-12-12T05:28:41.000Z",
    "category": "緊急救護",
    "place": "新竹市北區和平路",
@@ -59,7 +68,7 @@
    "state": "unknown"
   },
   {
-   "seq": 7,
+   "seq": 8,
    "receivedAt": "2026-12-12T05:27:14.000Z",
    "category": "火災",
    "place": "新竹市北區中山路",
@@ -68,22 +77,13 @@
    "state": "returning"
   },
   {
-   "seq": 8,
+   "seq": 9,
    "receivedAt": "2026-12-12T05:09:54.000Z",
    "category": "其他",
    "place": "新竹市東區南大路",
    "unit": "委外廠商",
    "status": "已派遣",
    "state": "dispatched"
-  },
-  {
-   "seq": 9,
-   "receivedAt": "2026-12-12T04:34:39.000Z",
-   "category": "緊急救護",
-   "place": "新竹市香山區南湖路",
-   "unit": "朝山分隊",
-   "status": "已返隊",
-   "state": "closed"
   },
   {
    "seq": 10,
