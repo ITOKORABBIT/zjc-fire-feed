@@ -1,20 +1,29 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-12T05:50:01.598Z",
- "count": 6,
+ "fetchedAt": "2026-12-12T06:00:01.552Z",
+ "count": 7,
  "items": [
   {
    "seq": 1,
+   "receivedAt": "2026-12-12T05:53:35.000Z",
+   "category": "緊急救護",
+   "place": "新竹市東區關新二街",
+   "unit": "金山分隊",
+   "status": "已到達",
+   "state": "unknown"
+  },
+  {
+   "seq": 2,
    "receivedAt": "2026-12-12T05:47:03.000Z",
    "category": "緊急救護",
    "place": "新竹市北區光華東街",
    "unit": "光復分隊",
-   "status": "已出動",
-   "state": "dispatched"
+   "status": "已到達",
+   "state": "unknown"
   },
   {
-   "seq": 2,
+   "seq": 3,
    "receivedAt": "2026-12-12T05:36:06.000Z",
    "category": "其他",
    "place": "新竹市東區國華街",
@@ -23,25 +32,25 @@
    "state": "dispatched"
   },
   {
-   "seq": 3,
+   "seq": 4,
    "receivedAt": "2026-12-12T05:28:41.000Z",
    "category": "緊急救護",
    "place": "新竹市北區和平路",
    "unit": "三民分隊",
-   "status": "已到達",
-   "state": "unknown"
-  },
-  {
-   "seq": 4,
-   "receivedAt": "2026-12-12T05:27:14.000Z",
-   "category": "火災",
-   "place": "新竹市北區中山路",
-   "unit": "中山分隊,明湖分隊,竹光分隊,香山分隊",
-   "status": "火已滅",
+   "status": "已到院",
    "state": "unknown"
   },
   {
    "seq": 5,
+   "receivedAt": "2026-12-12T05:27:14.000Z",
+   "category": "火災",
+   "place": "新竹市北區中山路",
+   "unit": "中山分隊,明湖分隊,竹光分隊,香山分隊",
+   "status": "返隊中",
+   "state": "returning"
+  },
+  {
+   "seq": 6,
    "receivedAt": "2026-12-12T05:09:54.000Z",
    "category": "其他",
    "place": "新竹市東區南大路",
@@ -50,7 +59,7 @@
    "state": "dispatched"
   },
   {
-   "seq": 6,
+   "seq": 7,
    "receivedAt": "2026-12-12T01:11:54.000Z",
    "category": "其他",
    "place": "新竹市東區澤藩路",
