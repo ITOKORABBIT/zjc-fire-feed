@@ -1,11 +1,20 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-12T17:30:02.103Z",
+ "fetchedAt": "2026-12-12T17:40:02.104Z",
  "count": 3,
  "items": [
   {
    "seq": 1,
+   "receivedAt": "2026-12-12T17:33:43.000Z",
+   "category": "其他",
+   "place": "新竹市東區力行路",
+   "unit": "金山分隊",
+   "status": "已出動",
+   "state": "dispatched"
+  },
+  {
+   "seq": 2,
    "receivedAt": "2026-12-12T14:37:16.000Z",
    "category": "緊急救護",
    "place": "新竹市香山區長興街",
@@ -14,22 +23,13 @@
    "state": "closed"
   },
   {
-   "seq": 2,
+   "seq": 3,
    "receivedAt": "2026-12-12T14:35:45.000Z",
    "category": "火災",
    "place": "新竹市香山區長興街",
    "unit": "明湖分隊,朝山分隊,竹光分隊,香山分隊",
    "status": "已返隊",
    "state": "closed"
-  },
-  {
-   "seq": 3,
-   "receivedAt": "2026-12-12T12:08:41.000Z",
-   "category": "其他",
-   "place": "新竹市北區中華路三段",
-   "unit": "委外廠商",
-   "status": "已派遣",
-   "state": "dispatched"
   }
  ]
 }
