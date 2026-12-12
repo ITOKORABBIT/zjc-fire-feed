@@ -1,20 +1,29 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-12T15:50:02.752Z",
- "count": 9,
+ "fetchedAt": "2026-12-12T16:00:02.127Z",
+ "count": 10,
  "items": [
   {
    "seq": 1,
-   "receivedAt": "2026-12-12T15:42:51.000Z",
+   "receivedAt": "2026-12-12T15:56:42.000Z",
    "category": "緊急救護",
-   "place": "新竹市東區公道五路二段",
-   "unit": "埔頂分隊",
-   "status": "已到達",
+   "place": "新竹市",
+   "unit": "",
+   "status": "已受理",
    "state": "unknown"
   },
   {
    "seq": 2,
+   "receivedAt": "2026-12-12T15:42:51.000Z",
+   "category": "緊急救護",
+   "place": "新竹市東區公道五路二段",
+   "unit": "埔頂分隊",
+   "status": "返隊中",
+   "state": "returning"
+  },
+  {
+   "seq": 3,
    "receivedAt": "2026-12-12T15:16:22.000Z",
    "category": "火災",
    "place": "新竹市東區竹蓮街",
@@ -23,25 +32,25 @@
    "state": "closed"
   },
   {
-   "seq": 3,
+   "seq": 4,
    "receivedAt": "2026-12-12T15:09:50.000Z",
    "category": "其他",
    "place": "新竹市香山區大湖路",
    "unit": "南寮分隊",
-   "status": "已出動",
-   "state": "dispatched"
+   "status": "已返隊",
+   "state": "closed"
   },
   {
-   "seq": 4,
+   "seq": 5,
    "receivedAt": "2026-12-12T14:37:16.000Z",
    "category": "緊急救護",
    "place": "新竹市香山區長興街",
    "unit": "朝山分隊",
-   "status": "已到院",
-   "state": "unknown"
+   "status": "返隊中",
+   "state": "returning"
   },
   {
-   "seq": 5,
+   "seq": 6,
    "receivedAt": "2026-12-12T14:35:45.000Z",
    "category": "火災",
    "place": "新竹市香山區長興街",
@@ -50,7 +59,7 @@
    "state": "returning"
   },
   {
-   "seq": 6,
+   "seq": 7,
    "receivedAt": "2026-12-12T14:27:05.000Z",
    "category": "其他",
    "place": "新竹市香山區大湖路",
@@ -59,7 +68,7 @@
    "state": "unknown"
   },
   {
-   "seq": 7,
+   "seq": 8,
    "receivedAt": "2026-12-12T14:18:55.000Z",
    "category": "其他",
    "place": "新竹市北區榮濱路和東大路四段",
@@ -68,7 +77,7 @@
    "state": "dispatched"
   },
   {
-   "seq": 8,
+   "seq": 9,
    "receivedAt": "2026-12-12T12:08:41.000Z",
    "category": "其他",
    "place": "新竹市北區中華路三段",
@@ -77,7 +86,7 @@
    "state": "dispatched"
   },
   {
-   "seq": 9,
+   "seq": 10,
    "receivedAt": "2026-12-12T05:09:54.000Z",
    "category": "其他",
    "place": "新竹市東區南大路",
