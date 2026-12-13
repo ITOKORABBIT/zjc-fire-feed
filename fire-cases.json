@@ -1,78 +1,60 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-13T12:40:01.857Z",
- "count": 8,
+ "fetchedAt": "2026-12-13T12:50:01.825Z",
+ "count": 6,
  "items": [
   {
    "seq": 1,
+   "receivedAt": "2026-12-13T12:42:21.000Z",
+   "category": "緊急救護",
+   "place": "新竹市東區慈雲路",
+   "unit": "埔頂分隊",
+   "status": "已到達",
+   "state": "unknown"
+  },
+  {
+   "seq": 2,
    "receivedAt": "2026-12-13T12:38:28.000Z",
    "category": "緊急救護",
    "place": "新竹市香山區牛埔東路",
    "unit": "竹光分隊",
-   "status": "已出動",
-   "state": "dispatched"
-  },
-  {
-   "seq": 2,
-   "receivedAt": "2026-12-13T12:28:00.000Z",
-   "category": "緊急救護",
-   "place": "新竹市北區東大路二段",
-   "unit": "中山分隊",
-   "status": "送醫中",
+   "status": "已到達",
    "state": "unknown"
   },
   {
    "seq": 3,
+   "receivedAt": "2026-12-13T12:28:00.000Z",
+   "category": "緊急救護",
+   "place": "新竹市北區東大路二段",
+   "unit": "中山分隊",
+   "status": "已返隊",
+   "state": "closed"
+  },
+  {
+   "seq": 4,
    "receivedAt": "2026-12-13T12:19:25.000Z",
    "category": "緊急救護",
    "place": "新竹市北區延平路一段",
    "unit": "香山分隊",
-   "status": "送醫中",
-   "state": "unknown"
-  },
-  {
-   "seq": 4,
-   "receivedAt": "2026-12-13T12:15:20.000Z",
-   "category": "緊急救護",
-   "place": "新竹市東區埔頂三路",
-   "unit": "埔頂分隊",
-   "status": "返隊中",
-   "state": "returning"
-  },
-  {
-   "seq": 5,
-   "receivedAt": "2026-12-13T11:53:53.000Z",
-   "category": "緊急救護",
-   "place": "新竹市香山區中華路六段",
-   "unit": "朝山分隊",
    "status": "已到院",
    "state": "unknown"
   },
   {
+   "seq": 5,
+   "receivedAt": "2026-12-13T12:15:20.000Z",
+   "category": "緊急救護",
+   "place": "新竹市東區埔頂三路",
+   "unit": "埔頂分隊",
+   "status": "已返隊",
+   "state": "closed"
+  },
+  {
    "seq": 6,
-   "receivedAt": "2026-12-13T09:48:32.000Z",
-   "category": "其他",
-   "place": "新竹市北區和福街",
-   "unit": "委外廠商",
-   "status": "返隊中",
-   "state": "returning"
-  },
-  {
-   "seq": 7,
-   "receivedAt": "2026-12-13T09:47:28.000Z",
-   "category": "其他",
-   "place": "新竹市香山區中華路四段",
-   "unit": "委外廠商",
-   "status": "返隊中",
-   "state": "returning"
-  },
-  {
-   "seq": 8,
-   "receivedAt": "2026-12-13T06:39:49.000Z",
-   "category": "其他",
-   "place": "新竹市香山區華德福街",
-   "unit": "委外廠商",
+   "receivedAt": "2026-12-13T11:53:53.000Z",
+   "category": "緊急救護",
+   "place": "新竹市香山區中華路六段",
+   "unit": "朝山分隊",
    "status": "返隊中",
    "state": "returning"
   }
