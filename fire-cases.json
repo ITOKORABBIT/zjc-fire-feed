@@ -1,20 +1,29 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-13T10:40:01.719Z",
+ "fetchedAt": "2026-12-13T10:50:01.732Z",
  "count": 6,
  "items": [
   {
    "seq": 1,
-   "receivedAt": "2026-12-13T10:11:08.000Z",
+   "receivedAt": "2026-12-13T10:42:48.000Z",
    "category": "緊急救護",
-   "place": "新竹市東區展業一路",
-   "unit": "埔頂分隊",
-   "status": "送醫中",
+   "place": "新竹市北區南大路",
+   "unit": "明湖分隊",
+   "status": "已到達",
    "state": "unknown"
   },
   {
    "seq": 2,
+   "receivedAt": "2026-12-13T10:11:08.000Z",
+   "category": "緊急救護",
+   "place": "新竹市東區展業一路",
+   "unit": "埔頂分隊",
+   "status": "已到院",
+   "state": "unknown"
+  },
+  {
+   "seq": 3,
    "receivedAt": "2026-12-13T09:57:16.000Z",
    "category": "緊急救護",
    "place": "新竹市香山區西濱路三段",
@@ -23,7 +32,7 @@
    "state": "unknown"
   },
   {
-   "seq": 3,
+   "seq": 4,
    "receivedAt": "2026-12-13T09:48:32.000Z",
    "category": "其他",
    "place": "新竹市北區和福街",
@@ -32,22 +41,13 @@
    "state": "returning"
   },
   {
-   "seq": 4,
+   "seq": 5,
    "receivedAt": "2026-12-13T09:47:28.000Z",
    "category": "其他",
    "place": "新竹市香山區中華路四段",
    "unit": "委外廠商",
    "status": "返隊中",
    "state": "returning"
-  },
-  {
-   "seq": 5,
-   "receivedAt": "2026-12-13T08:54:08.000Z",
-   "category": "緊急救護",
-   "place": "新竹市北區西濱路一段",
-   "unit": "南寮分隊",
-   "status": "已返隊",
-   "state": "closed"
   },
   {
    "seq": 6,
