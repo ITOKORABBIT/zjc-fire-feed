@@ -1,11 +1,20 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-14T07:00:02.289Z",
- "count": 8,
+ "fetchedAt": "2026-12-14T07:10:02.259Z",
+ "count": 9,
  "items": [
   {
    "seq": 1,
+   "receivedAt": "2026-12-14T07:01:54.000Z",
+   "category": "緊急救護",
+   "place": "新竹市香山區中山路",
+   "unit": "香山分隊",
+   "status": "已到達",
+   "state": "unknown"
+  },
+  {
+   "seq": 2,
    "receivedAt": "2026-12-14T06:30:15.000Z",
    "category": "緊急救護",
    "place": "新竹市東區公道五路三段",
@@ -14,16 +23,16 @@
    "state": "closed"
   },
   {
-   "seq": 2,
+   "seq": 3,
    "receivedAt": "2026-12-14T06:28:24.000Z",
    "category": "緊急救護",
    "place": "新竹市北區少年街",
    "unit": "中山分隊",
-   "status": "已到院",
-   "state": "unknown"
+   "status": "已返隊",
+   "state": "closed"
   },
   {
-   "seq": 3,
+   "seq": 4,
    "receivedAt": "2026-12-14T05:43:02.000Z",
    "category": "緊急救護",
    "place": "新竹市香山區花園新城一街",
@@ -32,7 +41,7 @@
    "state": "closed"
   },
   {
-   "seq": 4,
+   "seq": 5,
    "receivedAt": "2026-12-14T05:28:20.000Z",
    "category": "其他",
    "place": "新竹市東區光復路二段",
@@ -41,7 +50,7 @@
    "state": "dispatched"
   },
   {
-   "seq": 5,
+   "seq": 6,
    "receivedAt": "2026-12-14T04:38:27.000Z",
    "category": "緊急救護",
    "place": "新竹市東區興學街",
@@ -50,7 +59,7 @@
    "state": "closed"
   },
   {
-   "seq": 6,
+   "seq": 7,
    "receivedAt": "2026-12-14T02:41:26.000Z",
    "category": "緊急救護",
    "place": "新竹市東區西門街",
@@ -59,7 +68,7 @@
    "state": "closed"
   },
   {
-   "seq": 7,
+   "seq": 8,
    "receivedAt": "2026-12-14T01:58:34.000Z",
    "category": "其他",
    "place": "新竹市香山區牛埔東路",
@@ -68,7 +77,7 @@
    "state": "dispatched"
   },
   {
-   "seq": 8,
+   "seq": 9,
    "receivedAt": "2026-12-13T14:20:05.000Z",
    "category": "其他",
    "place": "新竹市香山區至善街",
