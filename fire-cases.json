@@ -1,20 +1,29 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-14T04:00:02.173Z",
- "count": 10,
+ "fetchedAt": "2026-12-14T04:10:02.227Z",
+ "count": 11,
  "items": [
   {
    "seq": 1,
-   "receivedAt": "2026-12-14T03:58:15.000Z",
-   "category": "緊急救護",
-   "place": "新竹市北區四維路",
-   "unit": "中山分隊",
+   "receivedAt": "2026-12-14T04:04:26.000Z",
+   "category": "其他",
+   "place": "新竹市香山區中華路五段",
+   "unit": "朝山分隊",
    "status": "已出動",
    "state": "dispatched"
   },
   {
    "seq": 2,
+   "receivedAt": "2026-12-14T03:58:15.000Z",
+   "category": "緊急救護",
+   "place": "新竹市北區四維路",
+   "unit": "中山分隊",
+   "status": "已到院",
+   "state": "unknown"
+  },
+  {
+   "seq": 3,
    "receivedAt": "2026-12-14T03:21:04.000Z",
    "category": "緊急救護",
    "place": "新竹市東區經國路一段和光華街",
@@ -23,7 +32,7 @@
    "state": "closed"
   },
   {
-   "seq": 3,
+   "seq": 4,
    "receivedAt": "2026-12-14T03:20:46.000Z",
    "category": "緊急救護",
    "place": "新竹市東區建新路",
@@ -32,7 +41,7 @@
    "state": "unknown"
   },
   {
-   "seq": 4,
+   "seq": 5,
    "receivedAt": "2026-12-14T03:14:14.000Z",
    "category": "緊急救護",
    "place": "新竹市東區勝利路",
@@ -41,7 +50,7 @@
    "state": "closed"
   },
   {
-   "seq": 5,
+   "seq": 6,
    "receivedAt": "2026-12-14T02:42:10.000Z",
    "category": "緊急救護",
    "place": "新竹市北區武陵路",
@@ -50,7 +59,7 @@
    "state": "closed"
   },
   {
-   "seq": 6,
+   "seq": 7,
    "receivedAt": "2026-12-14T02:41:26.000Z",
    "category": "緊急救護",
    "place": "新竹市東區西門街",
@@ -59,7 +68,7 @@
    "state": "closed"
   },
   {
-   "seq": 7,
+   "seq": 8,
    "receivedAt": "2026-12-14T02:12:05.000Z",
    "category": "緊急救護",
    "place": "新竹市東區金山八街",
@@ -68,7 +77,7 @@
    "state": "closed"
   },
   {
-   "seq": 8,
+   "seq": 9,
    "receivedAt": "2026-12-14T01:58:34.000Z",
    "category": "其他",
    "place": "新竹市香山區牛埔東路",
@@ -77,7 +86,7 @@
    "state": "dispatched"
   },
   {
-   "seq": 9,
+   "seq": 10,
    "receivedAt": "2026-12-14T01:05:39.000Z",
    "category": "緊急救護",
    "place": "新竹市北區世界街",
@@ -86,7 +95,7 @@
    "state": "closed"
   },
   {
-   "seq": 10,
+   "seq": 11,
    "receivedAt": "2026-12-13T14:20:05.000Z",
    "category": "其他",
    "place": "新竹市香山區至善街",
