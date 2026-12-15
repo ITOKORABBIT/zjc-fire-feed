@@ -1,25 +1,34 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-15T07:30:02.230Z",
- "count": 2,
+ "fetchedAt": "2026-12-15T07:40:02.228Z",
+ "count": 3,
  "items": [
   {
    "seq": 1,
+   "receivedAt": "2026-12-15T07:34:56.000Z",
+   "category": "緊急救護",
+   "place": "新竹市北區成德二街",
+   "unit": "明湖分隊",
+   "status": "已出動",
+   "state": "dispatched"
+  },
+  {
+   "seq": 2,
    "receivedAt": "2026-12-15T07:13:40.000Z",
    "category": "緊急救護",
    "place": "新竹市北區光華街",
    "unit": "三民分隊",
-   "status": "送醫中",
+   "status": "已到院",
    "state": "unknown"
   },
   {
-   "seq": 2,
+   "seq": 3,
    "receivedAt": "2026-12-15T07:12:31.000Z",
    "category": "緊急救護",
    "place": "新竹市東區光復路一段",
    "unit": "金山分隊",
-   "status": "已到達",
+   "status": "送醫中",
    "state": "unknown"
   }
  ]
