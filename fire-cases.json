@@ -1,29 +1,38 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-16T22:20:01.990Z",
- "count": 6,
+ "fetchedAt": "2026-12-16T22:30:01.985Z",
+ "count": 7,
  "items": [
   {
    "seq": 1,
-   "receivedAt": "2026-12-16T22:17:56.000Z",
+   "receivedAt": "2026-12-16T22:20:31.000Z",
    "category": "緊急救護",
-   "place": "新竹市東區光復路二段",
-   "unit": "三民分隊",
-   "status": "已派遣",
+   "place": "新竹市東區埔頂三路",
+   "unit": "金山分隊",
+   "status": "已出動",
    "state": "dispatched"
   },
   {
    "seq": 2,
-   "receivedAt": "2026-12-16T21:46:53.000Z",
+   "receivedAt": "2026-12-16T22:17:56.000Z",
    "category": "緊急救護",
-   "place": "新竹市東區",
-   "unit": "光復分隊,埔頂分隊",
-   "status": "送醫中",
+   "place": "新竹市東區光復路二段",
+   "unit": "三民分隊",
+   "status": "已到達",
    "state": "unknown"
   },
   {
    "seq": 3,
+   "receivedAt": "2026-12-16T21:46:53.000Z",
+   "category": "緊急救護",
+   "place": "新竹市東區",
+   "unit": "光復分隊,埔頂分隊",
+   "status": "已到院",
+   "state": "unknown"
+  },
+  {
+   "seq": 4,
    "receivedAt": "2026-12-16T20:14:11.000Z",
    "category": "其他",
    "place": "新竹市北區成功路",
@@ -32,7 +41,7 @@
    "state": "closed"
   },
   {
-   "seq": 4,
+   "seq": 5,
    "receivedAt": "2026-12-16T18:48:56.000Z",
    "category": "緊急救護",
    "place": "新竹市東區勝利路",
@@ -41,7 +50,7 @@
    "state": "closed"
   },
   {
-   "seq": 5,
+   "seq": 6,
    "receivedAt": "2026-12-16T15:38:59.000Z",
    "category": "緊急救護",
    "place": "新竹市東區新莊街",
@@ -50,7 +59,7 @@
    "state": "closed"
   },
   {
-   "seq": 6,
+   "seq": 7,
    "receivedAt": "2026-12-16T14:52:52.000Z",
    "category": "緊急救護",
    "place": "新竹市北區中正路",
