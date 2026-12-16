@@ -1,11 +1,38 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-16T04:30:02.112Z",
- "count": 2,
+ "fetchedAt": "2026-12-16T04:40:02.150Z",
+ "count": 5,
  "items": [
   {
    "seq": 1,
+   "receivedAt": "2026-12-16T04:35:26.000Z",
+   "category": "火災",
+   "place": "新竹市東區金城一路",
+   "unit": "三民分隊,光復分隊,埔頂分隊,金山分隊",
+   "status": "已出動",
+   "state": "dispatched"
+  },
+  {
+   "seq": 2,
+   "receivedAt": "2026-12-16T04:30:15.000Z",
+   "category": "其他",
+   "place": "新竹市東區S053新竹高商(408.32KW1408組)[新竹市東區學府路",
+   "unit": "委外廠商",
+   "status": "已派遣",
+   "state": "dispatched"
+  },
+  {
+   "seq": 3,
+   "receivedAt": "2026-12-16T04:30:00.000Z",
+   "category": "緊急救護",
+   "place": "新竹市北區光華北街",
+   "unit": "三民分隊",
+   "status": "已到達",
+   "state": "unknown"
+  },
+  {
+   "seq": 4,
    "receivedAt": "2026-12-16T04:00:43.000Z",
    "category": "緊急救護",
    "place": "新竹市香山區香村路",
@@ -14,7 +41,7 @@
    "state": "unknown"
   },
   {
-   "seq": 2,
+   "seq": 5,
    "receivedAt": "2026-12-16T03:06:30.000Z",
    "category": "緊急救護",
    "place": "新竹市北區和平路",
