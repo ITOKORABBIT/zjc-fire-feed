@@ -1,11 +1,20 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-17T05:10:02.343Z",
+ "fetchedAt": "2026-12-17T05:20:02.356Z",
  "count": 5,
  "items": [
   {
    "seq": 1,
+   "receivedAt": "2026-12-17T05:09:34.000Z",
+   "category": "緊急救護",
+   "place": "新竹市北區延平路一段",
+   "unit": "香山分隊",
+   "status": "已到達",
+   "state": "unknown"
+  },
+  {
+   "seq": 2,
    "receivedAt": "2026-12-17T05:03:43.000Z",
    "category": "緊急救護",
    "place": "新竹市東區東進路和公道五路三段",
@@ -14,7 +23,7 @@
    "state": "unknown"
   },
   {
-   "seq": 2,
+   "seq": 3,
    "receivedAt": "2026-12-17T04:48:04.000Z",
    "category": "其他",
    "place": "新竹市北區東大路二段",
@@ -23,22 +32,13 @@
    "state": "dispatched"
   },
   {
-   "seq": 3,
-   "receivedAt": "2026-12-17T04:04:58.000Z",
-   "category": "緊急救護",
-   "place": "十八尖山_出口1-博愛街",
-   "unit": "光復分隊",
-   "status": "已返隊",
-   "state": "closed"
-  },
-  {
    "seq": 4,
    "receivedAt": "2026-12-17T03:50:15.000Z",
    "category": "緊急救護",
    "place": "新竹市東區光復路一段",
    "unit": "金山分隊",
-   "status": "返隊中",
-   "state": "returning"
+   "status": "已返隊",
+   "state": "closed"
   },
   {
    "seq": 5,
