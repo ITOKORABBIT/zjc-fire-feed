@@ -1,11 +1,20 @@
 {
  "source": "新竹市消防局 即時案件",
  "sourceUrl": "https://119.hcfd.gov.tw/DTS/caselist/html",
- "fetchedAt": "2026-12-17T08:10:01.514Z",
- "count": 10,
+ "fetchedAt": "2026-12-17T08:20:01.532Z",
+ "count": 11,
  "items": [
   {
    "seq": 1,
+   "receivedAt": "2026-12-17T08:17:50.000Z",
+   "category": "其他",
+   "place": "新竹市香山區中華路六段",
+   "unit": "委外廠商",
+   "status": "已派遣",
+   "state": "dispatched"
+  },
+  {
+   "seq": 2,
    "receivedAt": "2026-12-17T07:45:46.000Z",
    "category": "緊急救護",
    "place": "新竹市香山區香村路",
@@ -14,16 +23,16 @@
    "state": "unknown"
   },
   {
-   "seq": 2,
+   "seq": 3,
    "receivedAt": "2026-12-17T07:33:59.000Z",
    "category": "緊急救護",
    "place": "新竹市東區草湖街",
    "unit": "香山分隊",
-   "status": "送醫中",
+   "status": "已到院",
    "state": "unknown"
   },
   {
-   "seq": 4,
+   "seq": 5,
    "receivedAt": "2026-12-17T07:30:55.000Z",
    "category": "緊急救護",
    "place": "新竹市北區林森路和南門街",
@@ -32,7 +41,7 @@
    "state": "unknown"
   },
   {
-   "seq": 3,
+   "seq": 4,
    "receivedAt": "2026-12-17T07:30:03.000Z",
    "category": "緊急救護",
    "place": "新竹市東區明湖路",
@@ -41,16 +50,16 @@
    "state": "unknown"
   },
   {
-   "seq": 5,
+   "seq": 6,
    "receivedAt": "2026-12-17T07:21:53.000Z",
    "category": "緊急救護",
    "place": "新竹市東區東門街",
    "unit": "光復分隊",
-   "status": "已到院",
-   "state": "unknown"
+   "status": "已返隊",
+   "state": "closed"
   },
   {
-   "seq": 6,
+   "seq": 7,
    "receivedAt": "2026-12-17T07:16:42.000Z",
    "category": "緊急救護",
    "place": "新竹市北區北大路",
@@ -59,16 +68,16 @@
    "state": "closed"
   },
   {
-   "seq": 7,
+   "seq": 8,
    "receivedAt": "2026-12-17T07:13:05.000Z",
    "category": "緊急救護",
    "place": "新竹市香山區中華路四段",
    "unit": "明湖分隊",
-   "status": "已到院",
-   "state": "unknown"
+   "status": "返隊中",
+   "state": "returning"
   },
   {
-   "seq": 8,
+   "seq": 9,
    "receivedAt": "2026-12-17T06:37:40.000Z",
    "category": "緊急救護",
    "place": "新竹市香山區育德街",
@@ -77,7 +86,7 @@
    "state": "closed"
   },
   {
-   "seq": 9,
+   "seq": 10,
    "receivedAt": "2026-12-17T05:24:27.000Z",
    "category": "其他",
    "place": "新竹市東區西門街",
@@ -86,7 +95,7 @@
    "state": "returning"
   },
   {
-   "seq": 10,
+   "seq": 11,
    "receivedAt": "2026-12-17T02:32:12.000Z",
    "category": "其他",
    "place": "新竹市東區高翠路",
